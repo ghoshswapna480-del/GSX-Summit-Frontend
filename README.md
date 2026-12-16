@@ -1,0 +1,541 @@
+![GSX Student Chapter — Summit Frontend. Design, code and collaboration.](assets/summit.png)
+
+# GSX Student Chapter · Frontend resource hub
+
+Welcome to **GSX Innovation Summit 2027**, backed by GirlScript Foundation. Start with one small part of the public website. Build an event card. By the end, a visitor should be able to find the date, understand the session and register from a phone.
+
+## About this hub
+
+New to web development? Follow the roadmap in order. If you already have a task, jump to the relevant guide or use the review checklist before opening a pull request. The exercises and font pairings are suggestions for practice.
+
+## Contents
+
+1. [Learning roadmap](#learning-roadmap)
+2. [UI and UX design](#ui-and-ux-design)
+3. [Frontend development](#frontend-development)
+4. [Git and GitHub](#git-and-github)
+5. [Font library](#font-library) and [pairings](#font-pairings)
+6. [GSX official palette](#gsx-official-palette)
+7. [GSX Student Chapter palette](#gsx-student-chapter-palette)
+8. [Review checklist](#review-checklist)
+
+## Learning roadmap
+
+| Step | Try this | Move on when… |
+| --- | --- | --- |
+| 1 · Sketch | Draw the event card on paper. | A classmate can point to the next action without hints. |
+| 2 · Set up | [Clone the project and create a branch](#git-and-github). | Git shows your branch name. |
+| 3 · Build | Write the content in HTML, then style it with CSS. | The card works on a narrow screen. |
+| 4 · Test | Navigate with the keyboard and enlarge the text. | You can still reach and read every control. |
+| 5 · Share | Open a pull request with a screenshot. | A teammate can repeat your checks. |
+
+## UI and UX design
+
+[![Watch the beginner UI/UX design course by Lets Uncover](https://i.ytimg.com/vi/truRwcI7-kg/mqdefault.jpg)](https://youtu.be/truRwcI7-kg?si=G9aHUPCmOixq9o7q)
+
+[UI/UX Design Full Course for Beginners 2025 · Lets Uncover](https://youtu.be/truRwcI7-kg?si=G9aHUPCmOixq9o7q)
+
+Start here before choosing colours. **User experience (UX)** covers the steps someone takes to reach a goal. **User interface (UI)** covers the controls, text and layout they use along the way.
+
+Try two sketches. Put the session title first in one and the date first in the other. Ask a friend, “Can you attend this session after class?” Watch where they look first. Use their answer to decide what needs more emphasis.
+
+## Frontend development
+
+**Phase 1 is the priority.** Build the public site first. Keep event content configurable so the participant platform and competition tools can use the same application later.
+
+| Phase | Planned experience |
+| --- | --- |
+| 1 · Public website | Landing page, Summit and GirlScript introductions, Promptathon rounds, timeline, speakers, rewards, registration guidance, FAQs and contact details. |
+| 2 · Participants | Google sign-in, profiles, solo and duo registration, invitations, review, submission, dashboard and learning resources. |
+| 3 · Competition | Round briefs, submissions, evaluation, qualification, leaderboards, results, Grand Finale and admin controls. |
+
+### First browser exercise
+
+You can try this now without installing a framework.
+
+- **HTML** gives content meaning. Use a heading for the session and a link for navigation.
+- **CSS** controls layout and appearance. Let long titles wrap and keep the date near the title.
+- **JavaScript** adds behaviour. Try it later for a session filter once the full list works on its own.
+
+<details>
+<summary>Build a practice card in a local index.html file</summary>
+
+Save the following as `index.html` in a practice folder and open it in a browser. The link jumps to sample instructions on the same page.
+
+```html
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Practice session</title>
+<style>
+  body { font: 1.125rem/1.5 system-ui, sans-serif; margin: 1rem; }
+  article { max-width: 32rem; padding: 1rem; border: 1px solid; }
+  a:focus-visible { outline: 3px solid; outline-offset: 4px; }
+</style>
+<article>
+  <h1>Design your first event card</h1>
+  <p>Saturday · 2 pm · Design lab</p>
+  <a href="#signup">How to register</a>
+</article>
+<h2 id="signup" tabindex="-1">Registration</h2>
+<p>Practice only. No bookings are being taken.</p>
+</html>
+```
+
+Replace the title with a longer one. Shrink the window, then press Tab and Enter to test the link. If the date disappears, check for a fixed height or hidden overflow.
+
+</details>
+
+![A tiny CSS change sends the Register button sliding across the page.](assets/tiny-css-change.gif)
+
+### Planned technology stack
+
+| Technology | Purpose |
+|---|---|
+| Next.js | Application framework |
+| React.js | UI development |
+| TypeScript | Type safety |
+| Tailwind CSS | Styling and responsive design |
+| GSAP | Optional advanced animations |
+| Lucide | Icons |
+| Playwright | Browser testing |
+| Lighthouse | Performance and accessibility testing |
+| Git and GitHub | Version control and code review |
+
+Prefer CSS and Tailwind transitions for simple animations. GSAP should only be introduced when genuinely necessary.
+
+<details>
+<summary>Set up the app and explore the proposed folders</summary>
+
+**This checkout contains documentation and assets.** The npm commands below need a package.json with the planned scripts. Until the app is added, use the browser exercise above.
+
+#### Prerequisites
+
+Start with these tools.
+
+- Node.js (LTS recommended).
+- npm.
+- Git.
+- A code editor such as Visual Studio Code.
+
+#### Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/parthdubz/GSX-Summit-Frontend.git
+```
+
+Navigate into the project:
+
+```bash
+cd GSX-Summit-Frontend
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Open the application at:
+
+```text
+http://localhost:3000
+```
+
+#### Available Scripts
+
+| Command | Description |
+|---|---|
+| `npm run dev` | Start development server |
+| `npm run build` | Create production build |
+| `npm run start` | Start production server |
+| `npm run lint` | Run lint checks |
+
+Additional scripts may be introduced as the project develops.
+
+---
+
+### Suggested Project Structure
+
+```text
+project/
+│
+├── public/
+│   ├── images/
+│   ├── icons/
+│   ├── logos/
+│   └── fonts/
+│
+├── src/
+│   ├── app/
+│   ├── components/
+│   │   ├── layout/
+│   │   ├── ui/
+│   │   ├── sections/
+│   │   └── animations/
+│   ├── content/
+│   ├── config/
+│   ├── hooks/
+│   ├── lib/
+│   ├── types/
+│   └── styles/
+│
+├── tests/
+├── docs/
+├── .gitignore
+├── package.json
+├── tsconfig.json
+├── next.config.ts
+└── README.md
+```
+
+Keep shared controls in `ui` and page sections in `sections` as the application grows.
+
+</details>
+
+<details>
+<summary>Design, accessibility and performance guidelines</summary>
+
+The actual GirlScript logo is the primary branding reference.
+
+The approved colour-scheme PDF is the definitive reference for the website's visual palette. It contains both the light and dark themes.
+
+#### Design Principles
+- Modern and minimalistic.
+- Professional and slightly futuristic.
+- Consistent branding.
+- Clear typography and visual hierarchy.
+- Responsive layouts.
+- Accessible colour contrast.
+- Consistent buttons, cards and navigation.
+
+The GirlScript orange should remain the central brand colour.
+
+Both light and dark themes should be supported while maintaining readability and visual consistency.
+
+Significant deviations from the approved branding or colour scheme should be discussed and approved before implementation.
+
+#### Animations
+Keep animations simple and purposeful.
+
+Examples:
+- Subtle fade-in effects.
+- Simple hero animations.
+- Button and card hover effects.
+- Smooth section transitions.
+- Basic interaction feedback.
+
+Avoid complicated 3D effects, excessive scroll-triggered animations and unnecessary visual effects. Respect reduced-motion preferences.
+
+#### Code Quality
+- Use TypeScript throughout the application.
+- Prefer reusable components.
+- Keep components focused and maintainable.
+- Avoid unnecessary code duplication.
+- Separate content and configuration from UI components.
+- Use meaningful variable and component names.
+- Keep dependencies to a minimum.
+
+#### Responsive Design
+
+The website must work across desktop, laptop, tablet and mobile devices. Mobile layouts should be designed alongside desktop layouts rather than treated as an afterthought.
+
+#### Accessibility
+
+Target WCAG 2.2 AA.
+
+Requirements include:
+- Semantic HTML.
+- Keyboard navigation.
+- Visible focus indicators.
+- Readable typography.
+- Sufficient colour contrast.
+- Appropriate image alternatives.
+- Reduced-motion support.
+
+#### Performance
+- Optimize images and fonts.
+- Lazy-load noncritical assets.
+- Avoid unnecessary client-side JavaScript.
+- Prevent layout shifts.
+- Test on representative mobile devices.
+- Keep animations performant.
+
+</details>
+
+<details>
+<summary>Future phases · registration, rounds and results</summary>
+
+The participant platform will use Google authentication.
+
+Only explicitly approved Symbiosis email domains will be permitted.
+
+Important requirements:
+- Maintain an approved-domain whitelist.
+- Validate domains on the backend.
+- Automatically create participant profiles.
+- Assign unique 4-digit participant IDs.
+- Support solo and duo registration.
+- Assign unique 3-digit team IDs.
+- Allow duo invitations and acceptance.
+- Provide a registration review step before final submission.
+
+Exact approved email domains must be confirmed before authentication is implemented.
+
+---
+
+### Competition Structure
+
+The Promptathon is planned in three rounds.
+
+| Round | Format |
+|---|---|
+| Round 1 | Remote |
+| Round 2 | Remote |
+| Round 3 | In person |
+
+Each round has its own settings.
+- A separate problem statement.
+- Its own scoring system.
+- Its own leaderboard.
+- Configurable qualification criteria.
+
+The number of qualifying teams should be controlled through the backend.
+
+---
+
+### Leaderboards & Content
+
+#### Leaderboards
+- Separate leaderboard for each round.
+- Backend-controlled unlocking.
+- Optional round-specific reveal videos.
+- First-visit video behaviour.
+- Persistent viewing status.
+- Top-three podium presentation.
+- Logged-in participant's own team ranking.
+
+#### Content Hub
+
+The resource page can include these materials.
+- Tutorials.
+- Faculty and industry specialist videos.
+- Chief Guest videos.
+- Problem statement explanations.
+- Announcements.
+- Round-specific instructions.
+- Leaderboard reveal videos.
+
+Videos should use streaming or embedded playback without providing direct download access.
+
+</details>
+
+## Git and GitHub
+
+[![Watch CodeWithHarry’s beginner Git and GitHub tutorial in Hindi](https://i.ytimg.com/vi/AB3J8ufDYHQ/mqdefault.jpg)](https://youtu.be/AB3J8ufDYHQ?si=XRKbbv-wQbFlIhYD)
+
+[Complete Git and GitHub Tutorial for Beginners in Hindi · CodeWithHarry](https://youtu.be/AB3J8ufDYHQ?si=XRKbbv-wQbFlIhYD)
+
+Use this before sharing your first change. **Git** records snapshots called commits. A **branch** gives you a place to work independently. On **GitHub**, a pull request lets teammates review your branch before merging it.
+
+<details>
+<summary>From a fresh clone to a pull request</summary>
+
+With Git installed, open a terminal in the folder where you keep projects. If you lack write access, fork the repository on GitHub first and use your fork’s clone URL below.
+
+```sh
+git clone https://github.com/parthdubz/GSX-Summit-Frontend.git
+cd GSX-Summit-Frontend
+git switch -c docs/card-review
+git status
+```
+
+For a documentation contribution, make a small improvement to this README. Check the diff (the lines you changed), then stage only the file you want to include.
+
+```sh
+git diff -- README.md
+git add README.md
+git diff --staged
+git commit -m "Clarify the event card review steps"
+git push -u origin docs/card-review
+```
+
+On GitHub, open **Compare & pull request** against the chapter repository’s default branch. Explain what changed and how you checked it. For visual changes, include narrow and wide screenshots.
+
+</details>
+
+## Font library
+
+Each image shows the same sample in the actual typeface. Select a family name to try your own text on Google Fonts.
+
+| Family and specimen | Where it works |
+| --- | --- |
+| [Lato](https://fonts.google.com/specimen/Lato?preview.script=Latn)<br>![Lato sample](assets/type/lato.png) | Open, friendly sans serif. Use for schedules, labels and buttons. |
+| [Montserrat Alternates](https://fonts.google.com/specimen/Montserrat+Alternates)<br>![Montserrat Alternates sample](assets/type/montserrat.png) | Geometric sans serif with distinctive letters. Try short section headings. |
+| [Playfair Display](https://fonts.google.com/specimen/Playfair+Display)<br>![Playfair Display sample](assets/type/playfair.png) | Strong contrast between thick and thin strokes. Give speaker names room at large sizes. |
+| [Lora](https://fonts.google.com/specimen/Lora)<br>![Lora sample](assets/type/lora.png) | Serif with flowing curves. Try longer speaker bios and recaps. |
+| [Cinzel](https://fonts.google.com/specimen/Cinzel?preview.script=Latn)<br>![Cinzel sample](assets/type/cinzel.png) | Formal, inscription-like capitals. Reserve for award titles. |
+| [Edu VIC WA NT Hand](https://fonts.google.com/specimen/Edu+VIC+WA+NT+Hand?preview.script=Latn)<br>![Edu VIC WA NT Hand sample](assets/type/edu.png) | Sloping handwriting. Use for a short annotation beside a sketch. |
+| [Indie Flower](https://fonts.google.com/specimen/Indie+Flower?preview.script=Latn)<br>![Indie Flower sample](assets/type/indie.png) | Loose, rounded handwriting. Try a playful caption on a workshop poster. |
+
+## Font pairings
+
+| Project | Heading or accent | Supporting text |
+| --- | --- | --- |
+| Session card | Montserrat Alternates | Lato keeps times and actions easy to scan. |
+| Speaker profile | Playfair Display | Lora gives the biography a softer rhythm. |
+| Award announcement | Cinzel | Lato balances the formal title. |
+| Workshop notes | Edu VIC WA NT Hand or Indie Flower | Lato keeps instructions clear. |
+
+Test the longest real title on a phone before settling on a pairing. A single family with two weights can also give a small card enough hierarchy.
+
+## GSX official palette
+
+The Student Chapter palette identifies **GirlScript orange** ![#E64C25 swatch](assets/palette/e64c25.png) `#E64C25` as the colour sampled from the GirlScript logo. Use the approved logo artwork as the brand reference. Both supplied files document the chapter theme, so a separate official GSX colour set is unconfirmed.
+
+## GSX Student Chapter palette
+
+The chapter PDF and its HTML source (`gsx-theme-palette1.4.html`) describe one theme with light and dark modes. Each **role** names a job a colour does. Use `--gsx-primary` for Register and `--gsx-secondary` for Add to calendar. The theme selects the shade for you.
+
+| Role | Light | Dark |
+| --- | --- | --- |
+| background | ![#F9EBDF swatch](assets/palette/f9ebdf.png) `#F9EBDF` | ![#160901 swatch](assets/palette/160901.png) `#160901` |
+| card | ![#FFF6EF swatch](assets/palette/fff6ef.png) `#FFF6EF` | ![#24170C swatch](assets/palette/24170c.png) `#24170C` |
+| primary | ![#D63909 swatch](assets/palette/d63909.png) `#D63909` | ![#F87B5C swatch](assets/palette/f87b5c.png) `#F87B5C` |
+| primary-hover | ![#B12A00 swatch](assets/palette/b12a00.png) `#B12A00` | ![#FFAC97 swatch](assets/palette/ffac97.png) `#FFAC97` |
+| primary-active | ![#8C1F00 swatch](assets/palette/8c1f00.png) `#8C1F00` | ![#FFCEC1 swatch](assets/palette/ffcec1.png) `#FFCEC1` |
+| secondary | ![#EBDBCD swatch](assets/palette/ebdbcd.png) `#EBDBCD` | ![#24170C swatch](assets/palette/24170c.png) `#24170C` |
+| accent | ![#F4D4B9 swatch](assets/palette/f4d4b9.png) `#F4D4B9` | ![#EFB788 swatch](assets/palette/efb788.png) `#EFB788` |
+| success | ![#007835 swatch](assets/palette/007835.png) `#007835` | ![#66BA7A swatch](assets/palette/66ba7a.png) `#66BA7A` |
+| warning | ![#E8BC78 swatch](assets/palette/e8bc78.png) `#E8BC78` | ![#D79700 swatch](assets/palette/d79700.png) `#D79700` |
+| destructive | ![#AE2945 swatch](assets/palette/ae2945.png) `#AE2945` | ![#D23857 swatch](assets/palette/d23857.png) `#D23857` |
+| info | ![#0066AC swatch](assets/palette/0066ac.png) `#0066AC` | ![#60ABEF swatch](assets/palette/60abef.png) `#60ABEF` |
+| ring | ![#D63909 swatch](assets/palette/d63909.png) `#D63909` | ![#F4D4B9 swatch](assets/palette/f4d4b9.png) `#F4D4B9` |
+
+Use **background** for the page and **card** for a session panel. Reserve **accent** for highlights. Use **ring** for keyboard focus, with space between the outline and the control.
+
+Pair each status with a label. Try **success** for Confirmed, **warning** for Waitlist and **info** for a schedule update. Use **destructive** for actions such as Cancel RSVP. Check the text against its actual background in each state.
+
+<details>
+<summary>More surfaces, borders and interaction states</summary>
+
+A hover colour appears under the pointer. An active colour appears while a control is pressed. Use the input colour for field outlines and the rule colours for dividers.
+
+| Role | Light | Dark |
+| --- | --- | --- |
+| popover | ![#FFFFFF swatch](assets/palette/ffffff.png) `#FFFFFF` | ![#362B22 swatch](assets/palette/362b22.png) `#362B22` |
+| surface-raised | ![#FFFFFF swatch](assets/palette/ffffff.png) `#FFFFFF` | ![#362B22 swatch](assets/palette/362b22.png) `#362B22` |
+| surface-sunken | ![#EBDBCD swatch](assets/palette/ebdbcd.png) `#EBDBCD` | ![#0D0702 swatch](assets/palette/0d0702.png) `#0D0702` |
+| muted | ![#EBDBCD swatch](assets/palette/ebdbcd.png) `#EBDBCD` | ![#24170C swatch](assets/palette/24170c.png) `#24170C` |
+| disabled-surface | ![#EBDBCD swatch](assets/palette/ebdbcd.png) `#EBDBCD` | ![#362B22 swatch](assets/palette/362b22.png) `#362B22` |
+| primary-subtle | ![#FFE7E0 swatch](assets/palette/ffe7e0.png) `#FFE7E0` | ![#460C01 swatch](assets/palette/460c01.png) `#460C01` |
+| secondary-hover | ![#D3C6BB swatch](assets/palette/d3c6bb.png) `#D3C6BB` | ![#362B22 swatch](assets/palette/362b22.png) `#362B22` |
+| secondary-active | ![#B0A7A0 swatch](assets/palette/b0a7a0.png) `#B0A7A0` | ![#4F463F swatch](assets/palette/4f463f.png) `#4F463F` |
+| accent-hover | ![#EFB788 swatch](assets/palette/efb788.png) `#EFB788` | ![#F4D4B9 swatch](assets/palette/f4d4b9.png) `#F4D4B9` |
+| accent-active | ![#E18F3F swatch](assets/palette/e18f3f.png) `#E18F3F` | ![#FAE9DC swatch](assets/palette/fae9dc.png) `#FAE9DC` |
+| destructive-hover | ![#891E35 swatch](assets/palette/891e35.png) `#891E35` | ![#AE2945 swatch](assets/palette/ae2945.png) `#AE2945` |
+| destructive-active | ![#651526 swatch](assets/palette/651526.png) `#651526` | ![#891E35 swatch](assets/palette/891e35.png) `#891E35` |
+| success-hover | ![#005E27 swatch](assets/palette/005e27.png) `#005E27` | ![#9ED4A8 swatch](assets/palette/9ed4a8.png) `#9ED4A8` |
+| success-active | ![#02441C swatch](assets/palette/02441c.png) `#02441C` | ![#C6E4CB swatch](assets/palette/c6e4cb.png) `#C6E4CB` |
+| warning-hover | ![#D79700 swatch](assets/palette/d79700.png) `#D79700` | ![#E8BC78 swatch](assets/palette/e8bc78.png) `#E8BC78` |
+| warning-active | ![#F0D7B1 swatch](assets/palette/f0d7b1.png) `#F0D7B1` | ![#F0D7B1 swatch](assets/palette/f0d7b1.png) `#F0D7B1` |
+| info-hover | ![#005087 swatch](assets/palette/005087.png) `#005087` | ![#9AC9F7 swatch](assets/palette/9ac9f7.png) `#9AC9F7` |
+| info-active | ![#003A65 swatch](assets/palette/003a65.png) `#003A65` | ![#C3DEF9 swatch](assets/palette/c3def9.png) `#C3DEF9` |
+| border | ![#D3C6BB swatch](assets/palette/d3c6bb.png) `#D3C6BB` | ![#362B22 swatch](assets/palette/362b22.png) `#362B22` |
+| border-strong | ![#6F6761 swatch](assets/palette/6f6761.png) `#6F6761` | ![#8B8580 swatch](assets/palette/8b8580.png) `#8B8580` |
+| input | ![#6F6761 swatch](assets/palette/6f6761.png) `#6F6761` | ![#8B8580 swatch](assets/palette/8b8580.png) `#8B8580` |
+| rule | ![#24170C swatch](assets/palette/24170c.png) `#24170C` | ![#FFF6EF swatch](assets/palette/fff6ef.png) `#FFF6EF` |
+| rule-quiet | ![#D3C6BB swatch](assets/palette/d3c6bb.png) `#D3C6BB` | ![#4F463F swatch](assets/palette/4f463f.png) `#4F463F` |
+
+</details>
+
+<details>
+<summary>Chart colours in series order</summary>
+
+Keep the sequence orange, teal, gold, green and violet. Label each series directly so readers can distinguish gold from green without relying on colour.
+
+| Role | Light | Dark |
+| --- | --- | --- |
+| chart-1 | ![#E64C25 swatch](assets/palette/e64c25.png) `#E64C25` | ![#FD623C swatch](assets/palette/fd623c.png) `#FD623C` |
+| chart-2 | ![#0098B3 swatch](assets/palette/0098b3.png) `#0098B3` | ![#00AECB swatch](assets/palette/00aecb.png) `#00AECB` |
+| chart-3 | ![#B37D00 swatch](assets/palette/b37d00.png) `#B37D00` | ![#CA8F12 swatch](assets/palette/ca8f12.png) `#CA8F12` |
+| chart-4 | ![#36A057 swatch](assets/palette/36a057.png) `#36A057` | ![#4DB469 swatch](assets/palette/4db469.png) `#4DB469` |
+| chart-5 | ![#986ED9 swatch](assets/palette/986ed9.png) `#986ED9` | ![#AB81EF swatch](assets/palette/ab81ef.png) `#AB81EF` |
+
+</details>
+
+## Review checklist
+
+- [ ] Read the page without images. Can you still identify the session and next step?
+- [ ] Check text contrast in light and dark modes. Pair colour cues with words such as “Sold out”.
+- [ ] Tab through every control. Keep focus visible and check that Enter follows links.
+- [ ] Try a narrow viewport and 200% zoom. Look for clipped titles and overlapping buttons.
+- [ ] Check destinations, dates and time zones. Remove sample details before publishing.
+- [ ] Review the staged diff for unrelated files, private data and credentials.
+
+### Before merging application changes
+
+Use a focused branch such as `feature/hero-section` or `fix/navbar-responsive`. Test locally, run lint and type checks, build for production and get a review before merging. Keep the main branch deployable. Exclude secrets, private environment files and participant data.
+
+Check interactions and page quality with these tools.
+
+- **Playwright:** Browser and interaction testing.
+- **Lighthouse:** Performance and accessibility checks.
+
+Measure these release targets on the production build.
+
+| Metric | Target |
+|---|---|
+| Lighthouse Performance | 95+ |
+| Largest Contentful Paint | ≤ 2.5 seconds |
+| Cumulative Layout Shift | ≤ 0.1 |
+| Interaction to Next Paint | ≤ 200 ms |
+| Accessibility | WCAG 2.2 AA |
+
+
+
+Test across different browsers, screen sizes and representative devices.
+
+<details>
+<summary>Team responsibilities and approvals</summary>
+
+| Team | Responsibilities |
+|---|---|
+| Frontend | UI/UX, implementation and responsiveness |
+| Backend | Authentication, database, APIs and competition management |
+| Cybersecurity | Security reviews and deployment configuration |
+| Media | Branding, graphics, videos and approved assets |
+| Events | Schedules, rewards, rules and speaker information |
+| Leadership | Approvals, scope and release authorization |
+
+Track tasks, owners, deadlines and blockers using the team's chosen project management tool.
+
+Progress should be reported every two days, with weekly team-lead meetings.
+
+---
+
+### Important Notes
+
+- Do not invent event dates, speakers, rewards or other public information.
+- Use only approved branding and media assets.
+- Keep event information configurable wherever possible.
+- Get approval for significant design or functional deviations.
+- Do not expose private participant information.
+- Keep the codebase ready for future development phases.
+
+</details>
+
+## Your first contribution
+
+A confusing instruction is a good first issue. Share the step you tried, what you expected and what happened. The next student who follows the guide will benefit from your notes.
+
+[Back to the roadmap](#learning-roadmap)
