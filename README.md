@@ -32,6 +32,14 @@ Wait for me to review the plan before editing.
 
 Share approved designs and public copy with the agent. Keep credentials, private participant records and secret environment files out of prompts and screenshots.
 
+## Project reference files
+
+| File | When to use it |
+| --- | --- |
+| [Frontend brief](docs/frontend-info.md) | Give your agent the scope, planned stack and release targets before it proposes changes. |
+| [Student Chapter palette · PDF](docs/gsx-student-chapter-palette.pdf) | Review light and dark colours side by side with your design. |
+| [Interactive palette · HTML](docs/gsx-theme-palette1.4.html) | Download the file and open it in a browser to switch themes and inspect component states. |
+
 ## Contents
 
 1. [Start with a coding agent](#start-with-a-coding-agent) · [FreeLLMAPI + Groq](#video-setup-with-freellmapi-and-groq) · [Local setup](#run-deepseek-locally) · [Learning roadmap](#learning-roadmap)

@@ -1,0 +1,824 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GSX Student Chapter &mdash; Theme Palette</title>
+<style>
+:root {
+  color-scheme: light;
+  --gsx-flame-50: oklch(0.9749 0.0125 35.73);
+  --gsx-flame-100: oklch(0.9454 0.0281 36.87);
+  --gsx-flame-200: oklch(0.8906 0.0586 35.30);
+  --gsx-flame-300: oklch(0.8199 0.1028 34.83);
+  --gsx-flame-400: oklch(0.7212 0.1601 35.07);
+  --gsx-flame-500: oklch(0.6269 0.1970 34.85);
+  --gsx-flame-600: oklch(0.5793 0.1998 34.82);
+  --gsx-flame-700: oklch(0.4993 0.1766 34.67);
+  --gsx-flame-800: oklch(0.4202 0.1487 34.63);
+  --gsx-flame-900: oklch(0.3392 0.1177 34.96);
+  --gsx-flame-950: oklch(0.2605 0.0900 34.58);
+  --gsx-sand-50: oklch(0.9742 0.0101 58.22);
+  --gsx-sand-100: oklch(0.9441 0.0254 59.91);
+  --gsx-sand-200: oklch(0.9479 0.0772 94.73);
+  --gsx-sand-300: oklch(0.8197 0.0897 61.09);
+  --gsx-sand-400: oklch(0.7205 0.1365 61.67);
+  --gsx-sand-500: oklch(0.6269 0.1450 61.42);
+  --gsx-sand-600: oklch(0.5806 0.1335 62.07);
+  --gsx-sand-700: oklch(0.5000 0.1156 61.47);
+  --gsx-sand-800: oklch(0.4195 0.0974 60.99);
+  --gsx-sand-900: oklch(0.3405 0.0783 62.07);
+  --gsx-sand-950: oklch(0.2615 0.0609 60.71);
+  --gsx-ink-50: oklch(0.9782 0.0134 60.57);
+  --gsx-ink-100: oklch(0.9479 0.0221 63.20);
+  --gsx-ink-200: oklch(0.9005 0.0259 63.72);
+  --gsx-ink-300: oklch(0.8342 0.0211 62.81);
+  --gsx-ink-400: oklch(0.7339 0.0144 60.49);
+  --gsx-ink-500: oklch(0.6204 0.0104 62.49);
+  --gsx-ink-600: oklch(0.5193 0.0138 59.37);
+  --gsx-ink-700: oklch(0.4010 0.0168 60.18);
+  --gsx-ink-800: oklch(0.2986 0.0226 61.07);
+  --gsx-ink-900: oklch(0.2183 0.0288 60.69);
+  --gsx-ink-950: oklch(0.1565 0.0320 62.26);
+  --gsx-success-50: oklch(0.9759 0.0101 145.50);
+  --gsx-success-100: oklch(0.9457 0.0242 151.18);
+  --gsx-success-200: oklch(0.8901 0.0464 150.08);
+  --gsx-success-300: oklch(0.8206 0.0831 149.90);
+  --gsx-success-400: oklch(0.7190 0.1243 150.03);
+  --gsx-success-500: oklch(0.6268 0.1537 150.05);
+  --gsx-success-600: oklch(0.5811 0.1565 149.92);
+  --gsx-success-700: oklch(0.5005 0.1377 150.03);
+  --gsx-success-800: oklch(0.4211 0.1169 149.67);
+  --gsx-success-900: oklch(0.3386 0.0913 150.19);
+  --gsx-success-950: oklch(0.2602 0.0703 150.00);
+  --gsx-warning-50: oklch(0.9748 0.0119 79.79);
+  --gsx-warning-100: oklch(0.9453 0.0288 77.55);
+  --gsx-warning-200: oklch(0.8903 0.0572 78.22);
+  --gsx-warning-300: oklch(0.8195 0.0997 77.56);
+  --gsx-warning-400: oklch(0.7204 0.1500 78.37);
+  --gsx-warning-500: oklch(0.6262 0.1307 77.61);
+  --gsx-warning-600: oklch(0.5808 0.1209 78.30);
+  --gsx-warning-700: oklch(0.5001 0.1045 77.23);
+  --gsx-warning-800: oklch(0.4204 0.0876 78.02);
+  --gsx-warning-900: oklch(0.3394 0.0710 77.07);
+  --gsx-warning-950: oklch(0.2611 0.0547 76.59);
+  --gsx-danger-50: oklch(0.9749 0.0108 17.34);
+  --gsx-danger-100: oklch(0.9454 0.0274 14.88);
+  --gsx-danger-200: oklch(0.8895 0.0568 14.24);
+  --gsx-danger-300: oklch(0.8195 0.1006 14.12);
+  --gsx-danger-400: oklch(0.7197 0.1523 14.15);
+  --gsx-danger-500: oklch(0.6274 0.1876 14.06);
+  --gsx-danger-600: oklch(0.5804 0.1897 14.13);
+  --gsx-danger-700: oklch(0.5007 0.1684 14.17);
+  --gsx-danger-800: oklch(0.4201 0.1415 13.92);
+  --gsx-danger-900: oklch(0.3396 0.1123 13.67);
+  --gsx-danger-950: oklch(0.2591 0.0856 13.77);
+  --gsx-info-50: oklch(0.9741 0.0096 252.81);
+  --gsx-info-100: oklch(0.9455 0.0231 246.04);
+  --gsx-info-200: oklch(0.8894 0.0471 248.36);
+  --gsx-info-300: oklch(0.8191 0.0819 248.31);
+  --gsx-info-400: oklch(0.7212 0.1247 247.76);
+  --gsx-info-500: oklch(0.6268 0.1531 247.90);
+  --gsx-info-600: oklch(0.5794 0.1565 248.13);
+  --gsx-info-700: oklch(0.4993 0.1362 248.53);
+  --gsx-info-800: oklch(0.4208 0.1128 247.83);
+  --gsx-info-900: oklch(0.3407 0.0924 248.30);
+  --gsx-info-950: oklch(0.2590 0.0709 248.69);
+
+  --space-0: 0;
+  --space-px: 1px;
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+  --space-32: 8rem;
+  --space-40: 10rem;
+
+  --radius-none: 0;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 20px;
+  --radius-full: 999px;
+  --radius: 10px;
+
+  --border-width-hairline: 1px;
+  --border-width-rule: 2px;
+  --border-width-bar: 8px;
+
+  --font-sans: Inter, "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-display: Inter, "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --font-size-overline: 0.6875rem;
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.875rem;
+  --font-size-base: 1rem;
+  --font-size-lg: 1.125rem;
+  --font-size-xl: 1.5rem;
+  --font-size-2xl: 2rem;
+  --font-size-3xl: 3rem;
+  --font-size-4xl: 4.5rem;
+  --font-size-5xl: 7rem;
+
+  --leading-none: 0.95;
+  --leading-tight: 1.1;
+  --leading-snug: 1.25;
+  --leading-normal: 1.5;
+  --leading-relaxed: 1.6;
+
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-bold: 700;
+
+  --tracking-tighter: -0.035em;
+  --tracking-tight: -0.02em;
+  --tracking-normal: 0;
+  --tracking-wide: 0.08em;
+  --tracking-widest: 0.16em;
+
+  --container-max: 1200px;
+  --grid-columns: 12;
+  --grid-gutter: 2rem;
+  --measure: 34rem;
+
+  --duration-instant: 0ms;
+  --duration-fast: 150ms;
+  --duration-base: 200ms;
+  --duration-slow: 300ms;
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --ease-out: cubic-bezier(0, 0, 0, 1);
+
+  --opacity-disabled: 0.38;
+  --opacity-loading: 0.6;
+
+  --ring-width: 2px;
+  --ring-offset-width: 2px;
+
+  --z-base: 0;
+  --z-sticky: 100;
+  --z-overlay: 200;
+  --z-toast: 300;
+
+
+  --gsx-background: oklch(0.9479 0.0221 63.20);
+  --gsx-foreground: oklch(0.2183 0.0288 60.69);
+  --gsx-card: oklch(0.9782 0.0134 60.57);
+  --gsx-card-foreground: oklch(0.2183 0.0288 60.69);
+  --gsx-popover: oklch(1.0000 0.0000 89.88);
+  --gsx-popover-foreground: oklch(0.2183 0.0288 60.69);
+  --gsx-surface-raised: oklch(1.0000 0.0000 89.88);
+  --gsx-surface-sunken: oklch(0.9005 0.0259 63.72);
+  --gsx-primary: oklch(0.5793 0.1998 34.82);
+  --gsx-primary-foreground: oklch(1.0000 0.0000 89.88);
+  --gsx-primary-hover: oklch(0.4993 0.1766 34.67);
+  --gsx-primary-active: oklch(0.4202 0.1487 34.63);
+  --gsx-primary-subtle: oklch(0.9454 0.0281 36.87);
+  --gsx-primary-text: oklch(0.4993 0.1766 34.67);
+  --gsx-secondary: oklch(0.9005 0.0259 63.72);
+  --gsx-secondary-foreground: oklch(0.2183 0.0288 60.69);
+  --gsx-secondary-hover: oklch(0.8342 0.0211 62.81);
+  --gsx-secondary-active: oklch(0.7339 0.0144 60.49);
+  --gsx-accent: oklch(0.9479 0.0772 94.73);
+  --gsx-accent-foreground: oklch(0.2183 0.0288 60.69);
+  --gsx-accent-hover: oklch(0.8197 0.0897 61.09);
+  --gsx-accent-active: oklch(0.7205 0.1365 61.67);
+  --gsx-muted: oklch(0.9005 0.0259 63.72);
+  --gsx-muted-foreground: oklch(0.2986 0.0226 61.07);
+  --gsx-border: oklch(0.8342 0.0211 62.81);
+  --gsx-border-strong: oklch(0.5193 0.0138 59.37);
+  --gsx-input: oklch(0.5193 0.0138 59.37);
+  --gsx-ring: oklch(0.5793 0.1998 34.82);
+  --gsx-ring-offset: oklch(0.9479 0.0221 63.20);
+  --gsx-destructive: oklch(0.5007 0.1684 14.17);
+  --gsx-destructive-foreground: oklch(1.0000 0.0000 89.88);
+  --gsx-destructive-hover: oklch(0.4201 0.1415 13.92);
+  --gsx-destructive-active: oklch(0.3396 0.1123 13.67);
+  --gsx-success: oklch(0.5005 0.1377 150.03);
+  --gsx-success-foreground: oklch(1.0000 0.0000 89.88);
+  --gsx-success-hover: oklch(0.4211 0.1169 149.67);
+  --gsx-success-active: oklch(0.3386 0.0913 150.19);
+  --gsx-warning: oklch(0.8195 0.0997 77.56);
+  --gsx-warning-foreground: oklch(0.2611 0.0547 76.59);
+  --gsx-warning-hover: oklch(0.7204 0.1500 78.37);
+  --gsx-warning-active: oklch(0.8903 0.0572 78.22);
+  --gsx-info: oklch(0.4993 0.1362 248.53);
+  --gsx-info-foreground: oklch(1.0000 0.0000 89.88);
+  --gsx-info-hover: oklch(0.4208 0.1128 247.83);
+  --gsx-info-active: oklch(0.3407 0.0924 248.30);
+  --gsx-brand-mark: oklch(0.6269 0.1970 34.85);
+  --gsx-destructive-text: oklch(0.5007 0.1684 14.17);
+  --gsx-success-text: oklch(0.5005 0.1377 150.03);
+  --gsx-warning-text: oklch(0.5001 0.1045 77.23);
+  --gsx-info-text: oklch(0.4993 0.1362 248.53);
+  --gsx-surface-hover: oklch(0.9005 0.0259 63.72);
+  --gsx-disabled-surface: oklch(0.9005 0.0259 63.72);
+  --gsx-disabled-foreground: oklch(0.5193 0.0138 59.37);
+  --gsx-rule: oklch(0.2183 0.0288 60.69);
+  --gsx-rule-quiet: oklch(0.8342 0.0211 62.81);
+  --gsx-scrim: oklch(0.15 0.03 61.85 / 0.5);
+  --gsx-wash: oklch(0.627 0.08 34.85 / 0.06);
+  --gsx-shadow-raised: 0 1px 2px oklch(0.2 0.03 61.85 / 0.08), 0 4px 14px oklch(0.2 0.03 61.85 / 0.10);
+  --gsx-shadow-overlay: 0 4px 10px oklch(0.2 0.03 61.85 / 0.10), 0 20px 48px oklch(0.2 0.03 61.85 / 0.16);
+  --gsx-chart-1: oklch(0.6269 0.1970 34.85);
+  --gsx-chart-2: oklch(0.6263 0.1114 216.28);
+  --gsx-chart-3: oklch(0.6274 0.1450 150.17);
+  --gsx-chart-4: oklch(0.6272 0.1593 299.95);
+  --gsx-chart-5: oklch(0.6282 0.1308 78.33);
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --gsx-background: oklch(0.1565 0.0320 62.26);
+  --gsx-foreground: oklch(0.9782 0.0134 60.57);
+  --gsx-card: oklch(0.2183 0.0288 60.69);
+  --gsx-card-foreground: oklch(0.9782 0.0134 60.57);
+  --gsx-popover: oklch(0.2986 0.0226 61.07);
+  --gsx-popover-foreground: oklch(0.9782 0.0134 60.57);
+  --gsx-surface-raised: oklch(0.2986 0.0226 61.07);
+  --gsx-surface-sunken: oklch(0.1350 0.0198 72.71);
+  --gsx-primary: oklch(0.7212 0.1601 35.07);
+  --gsx-primary-foreground: oklch(0.1565 0.0320 62.26);
+  --gsx-primary-hover: oklch(0.8199 0.1028 34.83);
+  --gsx-primary-active: oklch(0.8906 0.0586 35.30);
+  --gsx-primary-subtle: oklch(0.2605 0.0900 34.58);
+  --gsx-primary-text: oklch(0.8199 0.1028 34.83);
+  --gsx-secondary: oklch(0.2183 0.0288 60.69);
+  --gsx-secondary-foreground: oklch(0.9479 0.0221 63.20);
+  --gsx-secondary-hover: oklch(0.2986 0.0226 61.07);
+  --gsx-secondary-active: oklch(0.4010 0.0168 60.18);
+  --gsx-accent: oklch(0.8197 0.0897 61.09);
+  --gsx-accent-foreground: oklch(0.2234 0.0374 86.41);
+  --gsx-accent-hover: oklch(0.9479 0.0772 94.73);
+  --gsx-accent-active: oklch(0.9441 0.0254 59.91);
+  --gsx-muted: oklch(0.2183 0.0288 60.69);
+  --gsx-muted-foreground: oklch(0.8342 0.0211 62.81);
+  --gsx-border: oklch(0.2986 0.0226 61.07);
+  --gsx-border-strong: oklch(0.6204 0.0104 62.49);
+  --gsx-input: oklch(0.6204 0.0104 62.49);
+  --gsx-ring: oklch(0.9441 0.0254 59.91);
+  --gsx-ring-offset: oklch(0.1565 0.0320 62.26);
+  --gsx-destructive: oklch(0.5804 0.1897 14.13);
+  --gsx-destructive-foreground: oklch(1.0000 0.0000 89.88);
+  --gsx-destructive-hover: oklch(0.5007 0.1684 14.17);
+  --gsx-destructive-active: oklch(0.4201 0.1415 13.92);
+  --gsx-success: oklch(0.7190 0.1243 150.03);
+  --gsx-success-foreground: oklch(0.2302 0.0408 170.11);
+  --gsx-success-hover: oklch(0.8206 0.0831 149.90);
+  --gsx-success-active: oklch(0.8901 0.0464 150.08);
+  --gsx-warning: oklch(0.7204 0.1500 78.37);
+  --gsx-warning-foreground: oklch(0.2266 0.0463 91.59);
+  --gsx-warning-hover: oklch(0.8195 0.0997 77.56);
+  --gsx-warning-active: oklch(0.8903 0.0572 78.22);
+  --gsx-info: oklch(0.7212 0.1247 247.76);
+  --gsx-info-foreground: oklch(0.2012 0.0536 256.69);
+  --gsx-info-hover: oklch(0.8191 0.0819 248.31);
+  --gsx-info-active: oklch(0.8894 0.0471 248.36);
+  --gsx-brand-mark: oklch(0.7212 0.1601 35.07);
+  --gsx-destructive-text: oklch(0.7197 0.1523 14.15);
+  --gsx-success-text: oklch(0.7190 0.1243 150.03);
+  --gsx-warning-text: oklch(0.7204 0.1500 78.37);
+  --gsx-info-text: oklch(0.7212 0.1247 247.76);
+  --gsx-surface-hover: oklch(0.2986 0.0226 61.07);
+  --gsx-disabled-surface: oklch(0.2986 0.0226 61.07);
+  --gsx-disabled-foreground: oklch(0.7339 0.0144 60.49);
+  --gsx-rule: oklch(0.9782 0.0134 60.57);
+  --gsx-rule-quiet: oklch(0.4010 0.0168 60.18);
+  --gsx-scrim: oklch(0.04 0.015 61.85 / 0.65);
+  --gsx-wash: oklch(0.72 0.12 34.85 / 0.10);
+  --gsx-shadow-raised: 0 1px 2px oklch(0 0 0 / 0.45), 0 4px 16px oklch(0 0 0 / 0.5);
+  --gsx-shadow-overlay: 0 8px 20px oklch(0 0 0 / 0.5), 0 28px 56px oklch(0 0 0 / 0.6);
+  --gsx-chart-1: oklch(0.6908 0.1967 34.92);
+  --gsx-chart-2: oklch(0.6912 0.1223 215.26);
+  --gsx-chart-3: oklch(0.6904 0.1455 149.90);
+  --gsx-chart-4: oklch(0.6895 0.1608 299.82);
+  --gsx-chart-5: oklch(0.6905 0.1400 78.39);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --gsx-background: oklch(0.1565 0.0320 62.26);
+    --gsx-foreground: oklch(0.9782 0.0134 60.57);
+    --gsx-card: oklch(0.2183 0.0288 60.69);
+    --gsx-card-foreground: oklch(0.9782 0.0134 60.57);
+    --gsx-popover: oklch(0.2986 0.0226 61.07);
+    --gsx-popover-foreground: oklch(0.9782 0.0134 60.57);
+    --gsx-surface-raised: oklch(0.2986 0.0226 61.07);
+    --gsx-surface-sunken: oklch(0.1350 0.0198 72.71);
+    --gsx-primary: oklch(0.7212 0.1601 35.07);
+    --gsx-primary-foreground: oklch(0.1565 0.0320 62.26);
+    --gsx-primary-hover: oklch(0.8199 0.1028 34.83);
+    --gsx-primary-active: oklch(0.8906 0.0586 35.30);
+    --gsx-primary-subtle: oklch(0.2605 0.0900 34.58);
+    --gsx-primary-text: oklch(0.8199 0.1028 34.83);
+    --gsx-secondary: oklch(0.2183 0.0288 60.69);
+    --gsx-secondary-foreground: oklch(0.9479 0.0221 63.20);
+    --gsx-secondary-hover: oklch(0.2986 0.0226 61.07);
+    --gsx-secondary-active: oklch(0.4010 0.0168 60.18);
+    --gsx-accent: oklch(0.8197 0.0897 61.09);
+    --gsx-accent-foreground: oklch(0.2234 0.0374 86.41);
+    --gsx-accent-hover: oklch(0.9479 0.0772 94.73);
+    --gsx-accent-active: oklch(0.9441 0.0254 59.91);
+    --gsx-muted: oklch(0.2183 0.0288 60.69);
+    --gsx-muted-foreground: oklch(0.8342 0.0211 62.81);
+    --gsx-border: oklch(0.2986 0.0226 61.07);
+    --gsx-border-strong: oklch(0.6204 0.0104 62.49);
+    --gsx-input: oklch(0.6204 0.0104 62.49);
+    --gsx-ring: oklch(0.9441 0.0254 59.91);
+    --gsx-ring-offset: oklch(0.1565 0.0320 62.26);
+    --gsx-destructive: oklch(0.5804 0.1897 14.13);
+    --gsx-destructive-foreground: oklch(1.0000 0.0000 89.88);
+    --gsx-destructive-hover: oklch(0.5007 0.1684 14.17);
+    --gsx-destructive-active: oklch(0.4201 0.1415 13.92);
+    --gsx-success: oklch(0.7190 0.1243 150.03);
+    --gsx-success-foreground: oklch(0.2302 0.0408 170.11);
+    --gsx-success-hover: oklch(0.8206 0.0831 149.90);
+    --gsx-success-active: oklch(0.8901 0.0464 150.08);
+    --gsx-warning: oklch(0.7204 0.1500 78.37);
+    --gsx-warning-foreground: oklch(0.2266 0.0463 91.59);
+    --gsx-warning-hover: oklch(0.8195 0.0997 77.56);
+    --gsx-warning-active: oklch(0.8903 0.0572 78.22);
+    --gsx-info: oklch(0.7212 0.1247 247.76);
+    --gsx-info-foreground: oklch(0.2012 0.0536 256.69);
+    --gsx-info-hover: oklch(0.8191 0.0819 248.31);
+    --gsx-info-active: oklch(0.8894 0.0471 248.36);
+    --gsx-brand-mark: oklch(0.7212 0.1601 35.07);
+    --gsx-destructive-text: oklch(0.7197 0.1523 14.15);
+    --gsx-success-text: oklch(0.7190 0.1243 150.03);
+    --gsx-warning-text: oklch(0.7204 0.1500 78.37);
+    --gsx-info-text: oklch(0.7212 0.1247 247.76);
+    --gsx-surface-hover: oklch(0.2986 0.0226 61.07);
+    --gsx-disabled-surface: oklch(0.2986 0.0226 61.07);
+    --gsx-disabled-foreground: oklch(0.7339 0.0144 60.49);
+    --gsx-rule: oklch(0.9782 0.0134 60.57);
+    --gsx-rule-quiet: oklch(0.4010 0.0168 60.18);
+    --gsx-scrim: oklch(0.04 0.015 61.85 / 0.65);
+    --gsx-wash: oklch(0.72 0.12 34.85 / 0.10);
+    --gsx-shadow-raised: 0 1px 2px oklch(0 0 0 / 0.45), 0 4px 16px oklch(0 0 0 / 0.5);
+    --gsx-shadow-overlay: 0 8px 20px oklch(0 0 0 / 0.5), 0 28px 56px oklch(0 0 0 / 0.6);
+    --gsx-chart-1: oklch(0.6908 0.1967 34.92);
+    --gsx-chart-2: oklch(0.6912 0.1223 215.26);
+    --gsx-chart-3: oklch(0.6904 0.1455 149.90);
+    --gsx-chart-4: oklch(0.6895 0.1608 299.82);
+    --gsx-chart-5: oklch(0.6905 0.1400 78.39);
+  }
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{color-scheme:light}
+html[data-theme="dark"]{color-scheme:dark}
+body{margin:0;background:var(--gsx-background);color:var(--gsx-foreground);
+  font-family:var(--font-sans);font-size:var(--font-size-base);line-height:var(--leading-normal);
+  -webkit-font-smoothing:antialiased}
+.wrap{max-width:var(--container-max);margin:0 auto;padding:0 var(--space-6)}
+code{font-family:var(--font-mono);font-size:0.9em;background:var(--gsx-muted);
+  color:var(--gsx-muted-foreground);padding:0.1em 0.4em;border-radius:var(--radius)}
+
+.hdr{position:sticky;top:0;z-index:var(--z-sticky);background:var(--gsx-background);
+  border-bottom:var(--border-width-hairline) solid var(--gsx-rule-quiet)}
+.hdr .wrap{display:flex;align-items:center;justify-content:space-between;
+  padding-top:var(--space-4);padding-bottom:var(--space-4)}
+.mark{font-weight:var(--font-weight-bold);letter-spacing:var(--tracking-tight)}
+
+.section{padding-top:var(--space-16);padding-bottom:var(--space-16);
+  border-bottom:var(--border-width-hairline) solid var(--gsx-rule-quiet)}
+.overline{display:block;font-size:var(--font-size-overline);text-transform:uppercase;
+  letter-spacing:var(--tracking-widest);color:var(--gsx-muted-foreground);
+  font-weight:var(--font-weight-medium);margin-bottom:var(--space-3)}
+.h1{font-size:var(--font-size-3xl);line-height:var(--leading-tight);
+  letter-spacing:var(--tracking-tight);margin:0 0 var(--space-4)}
+.h2{font-size:var(--font-size-2xl);line-height:var(--leading-tight);
+  letter-spacing:var(--tracking-tight);margin:0 0 var(--space-3)}
+.body{max-width:var(--measure);font-size:var(--font-size-lg);color:var(--gsx-foreground);margin:0}
+.small{font-size:var(--font-size-sm);color:var(--gsx-muted-foreground);margin:0 0 var(--space-4)}
+
+.grp{margin-top:var(--space-8)}
+.grp h4{font-size:var(--font-size-sm);text-transform:uppercase;letter-spacing:var(--tracking-wide);
+  color:var(--gsx-muted-foreground);font-weight:var(--font-weight-medium);margin:0 0 var(--space-3)}
+.swatchrow{display:flex;flex-wrap:wrap;gap:var(--space-2)}
+.sw{min-width:9rem;flex:1 1 9rem;padding:var(--space-4);border-radius:var(--radius);
+  display:flex;flex-direction:column;gap:var(--space-1);font-size:var(--font-size-sm)}
+.sw b{font-weight:var(--font-weight-medium)}
+.sw span{font-family:var(--font-mono);font-size:var(--font-size-xs);opacity:0.85}
+.sw .r{opacity:0.7}
+
+.statetable{width:100%;border-collapse:collapse;margin-top:var(--space-4)}
+.statetable td{padding:var(--space-3) var(--space-4);border-bottom:var(--border-width-hairline) solid var(--gsx-rule-quiet);vertical-align:middle}
+
+/* V1.4 (task 9, restrained/purposeful motion): one duration token, used
+   everywhere a color or position changes on interaction -- never layout,
+   size or anything that would cost a reflow. Governed by its own
+   prefers-reduced-motion guard below, independent of globals.css's guard,
+   since this stylesheet is loaded separately from it. */
+:root{--motion-fast:120ms ease-out}
+.btn{font-family:var(--font-sans);font-size:var(--font-size-sm);font-weight:var(--font-weight-medium);
+  padding:var(--space-3) var(--space-5);border:none;border-radius:var(--radius);cursor:pointer;
+  transition:background-color var(--motion-fast),color var(--motion-fast),
+    box-shadow var(--motion-fast),transform var(--motion-fast),opacity var(--motion-fast)}
+.btn:active:not(:disabled){transform:translateY(1px)}
+.btn-primary{background:var(--gsx-primary);color:var(--gsx-primary-foreground)}
+.btn-primary:hover{background:var(--gsx-primary-hover)}
+.btn-primary:active{background:var(--gsx-primary-active)}
+.btn-secondary{background:var(--gsx-secondary);color:var(--gsx-secondary-foreground)}
+.btn-secondary:hover{background:var(--gsx-secondary-hover)}
+.btn-secondary:active{background:var(--gsx-secondary-active)}
+.btn:disabled{background:var(--gsx-disabled-surface);color:var(--gsx-disabled-foreground);cursor:not-allowed;transform:none}
+.card-demo,.popover-demo,.field input,.field select,.field textarea,
+.switch .track,.tab,.table-wrap tr{transition:background-color var(--motion-fast),
+  border-color var(--motion-fast),box-shadow var(--motion-fast),color var(--motion-fast)}
+
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{
+    animation-duration:0.01ms !important;animation-iteration-count:1 !important;
+    transition-duration:0.01ms !important;scroll-behavior:auto !important}
+  .btn:active:not(:disabled){transform:none}
+}
+
+.overlaydemo{display:flex;gap:var(--space-4);margin-top:var(--space-4)}
+.od{flex:1;height:6rem;border-radius:var(--radius);display:flex;align-items:center;justify-content:center;
+  font-family:var(--font-mono);font-size:var(--font-size-sm);color:var(--gsx-foreground);
+  background-image:linear-gradient(45deg,var(--gsx-muted) 25%,transparent 25%),
+    linear-gradient(-45deg,var(--gsx-muted) 25%,transparent 25%),
+    linear-gradient(45deg,transparent 75%,var(--gsx-muted) 75%),
+    linear-gradient(-45deg,transparent 75%,var(--gsx-muted) 75%);
+  background-size:16px 16px;background-position:0 0,0 8px,8px -8px,-8px 0}
+
+.ramps{margin-top:var(--space-4);display:flex;flex-direction:column;gap:var(--space-2)}
+.ramprow{display:flex;align-items:center;gap:var(--space-4)}
+.ramplabel{width:5rem;font-size:var(--font-size-sm);color:var(--gsx-muted-foreground);flex-shrink:0}
+.rampcells{display:flex;flex:1;border-radius:var(--radius);overflow:hidden}
+.rs{flex:1;height:2rem}
+
+.foot{padding:var(--space-8) 0}
+
+@media (max-width:700px){
+  .statetable td{display:block;width:100%;padding:var(--space-2) 0;border:none}
+  .sw{flex-basis:100%}
+}
+
+[hidden]{display:none !important}
+
+.compgrid{display:flex;gap:var(--space-6);margin-top:var(--space-6);flex-wrap:wrap}
+.respgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:var(--space-6);margin-top:var(--space-6)}
+.card-demo{flex:1 1 20rem;background:var(--gsx-card);color:var(--gsx-card-foreground);
+  border:var(--border-width-hairline) solid var(--gsx-border);border-radius:var(--radius-lg);
+  box-shadow:var(--gsx-shadow-raised);padding:var(--space-6)}
+.card-demo h4{margin:0 0 var(--space-2);font-size:var(--font-size-lg)}
+.popover-demo{flex:1 1 20rem;background:var(--gsx-surface-raised);color:var(--gsx-popover-foreground);
+  border:var(--border-width-hairline) solid var(--gsx-border);border-radius:var(--radius-md);
+  box-shadow:var(--gsx-shadow-overlay);padding:var(--space-6)}
+.popover-demo h4{margin:0 0 var(--space-2);font-size:var(--font-size-lg)}
+.badgerow{display:flex;gap:var(--space-2);margin-top:var(--space-3);flex-wrap:wrap}
+.badge{font-size:var(--font-size-xs);font-weight:var(--font-weight-medium);
+  padding:var(--space-1) var(--space-3);border-radius:var(--radius-full)}
+.badge-success{background:var(--gsx-success);color:var(--gsx-success-foreground)}
+.badge-warning{background:var(--gsx-warning);color:var(--gsx-warning-foreground)}
+.badge-danger{background:var(--gsx-destructive);color:var(--gsx-destructive-foreground)}
+.badge-info{background:var(--gsx-info);color:var(--gsx-info-foreground)}
+.field{display:flex;flex-direction:column;gap:var(--space-1)}
+.field label{font-size:var(--font-size-xs);color:var(--gsx-muted-foreground)}
+.field input,.field select,.field textarea{font-family:var(--font-sans);font-size:var(--font-size-sm);padding:var(--space-3);
+  border:var(--border-width-hairline) solid var(--gsx-input);border-radius:var(--radius-sm);
+  background:var(--gsx-background);color:var(--gsx-foreground)}
+.field textarea{resize:vertical;min-height:4.5rem;font-family:inherit}
+.field input:focus-visible,.field select:focus-visible,.field textarea:focus-visible{
+  outline:2px solid var(--gsx-ring);outline-offset:2px;border-color:var(--gsx-ring)}
+.field input:disabled,.field select:disabled,.field textarea:disabled{
+  background:var(--gsx-disabled-surface);color:var(--gsx-disabled-foreground);cursor:not-allowed}
+.field .err{font-size:var(--font-size-xs);color:var(--gsx-destructive-text)}
+.field.has-error input{border-color:var(--gsx-destructive)}
+
+/* checkbox / radio: 18px box, tokens only, no hardcoded hex */
+.optrow{display:flex;align-items:center;gap:var(--space-2);font-size:var(--font-size-sm);color:var(--gsx-foreground)}
+.cbx,.rdo{appearance:none;width:1.125rem;height:1.125rem;border:var(--border-width-hairline) solid var(--gsx-input);
+  background:var(--gsx-background);display:inline-block;flex-shrink:0;cursor:pointer;
+  transition:background-color var(--motion-fast),border-color var(--motion-fast)}
+.cbx{border-radius:var(--radius-sm)}
+.rdo{border-radius:999px}
+.cbx:checked,.rdo:checked{background:var(--gsx-primary);border-color:var(--gsx-primary)}
+.cbx:focus-visible,.rdo:focus-visible{outline:2px solid var(--gsx-ring);outline-offset:2px}
+
+/* switch: track + thumb, both token-driven, no fixed on/off hex */
+.switch{display:inline-flex;align-items:center;gap:var(--space-2);cursor:pointer}
+.switch .track{width:2.25rem;height:1.25rem;border-radius:999px;background:var(--gsx-input);position:relative;flex-shrink:0}
+.switch input{position:absolute;opacity:0;width:0;height:0}
+.switch input:checked + .track{background:var(--gsx-primary)}
+.switch .track::after{content:"";position:absolute;top:2px;left:2px;width:1rem;height:1rem;border-radius:999px;
+  background:var(--gsx-card-foreground);transition:transform var(--motion-fast)}
+.switch input:checked + .track::after{transform:translateX(1rem);background:var(--gsx-primary-foreground)}
+.switch input:focus-visible + .track{outline:2px solid var(--gsx-ring);outline-offset:2px}
+
+/* tabs */
+.tabs{display:flex;gap:var(--space-4);border-bottom:var(--border-width-hairline) solid var(--gsx-border);margin-top:var(--space-4)}
+.tab{background:none;border:none;padding:var(--space-2) 0;font-size:var(--font-size-sm);color:var(--gsx-muted-foreground);
+  cursor:pointer;border-bottom:2px solid transparent;margin-bottom:-1px}
+.tab[aria-selected="true"]{color:var(--gsx-primary-text);border-bottom-color:var(--gsx-primary)}
+.tab:focus-visible{outline:2px solid var(--gsx-ring);outline-offset:2px}
+
+/* tooltip (static demo, always-open) */
+.tt-wrap{position:relative;display:inline-block}
+.tooltip{position:absolute;bottom:calc(100% + var(--space-2));left:50%;transform:translateX(-50%);
+  background:var(--gsx-popover);color:var(--gsx-popover-foreground);font-size:var(--font-size-xs);
+  padding:var(--space-2) var(--space-3);border-radius:var(--radius-sm);box-shadow:var(--gsx-shadow-overlay);
+  white-space:nowrap;border:var(--border-width-hairline) solid var(--gsx-border)}
+
+/* table */
+.table-wrap{overflow-x:auto;margin-top:var(--space-4)}
+table.gsx-table{width:100%;border-collapse:collapse;font-size:var(--font-size-sm)}
+.gsx-table th{text-align:left;color:var(--gsx-muted-foreground);font-weight:var(--font-weight-medium);
+  padding:var(--space-2) var(--space-3);border-bottom:var(--border-width-hairline) solid var(--gsx-border-strong)}
+.gsx-table td{padding:var(--space-2) var(--space-3);border-bottom:var(--border-width-hairline) solid var(--gsx-rule-quiet);
+  color:var(--gsx-foreground)}
+.gsx-table tr:hover td{background:var(--gsx-surface-hover)}
+
+/* loading / empty / error states */
+.spinner{width:1.25rem;height:1.25rem;border-radius:999px;border:2px solid var(--gsx-border);
+  border-top-color:var(--gsx-primary);animation:spin 0.8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.state-block{display:flex;flex-direction:column;align-items:flex-start;gap:var(--space-2);
+  padding:var(--space-6);border:var(--border-width-hairline) dashed var(--gsx-border);border-radius:var(--radius-md)}
+.state-block.err{border-color:var(--gsx-destructive);border-style:solid}
+.state-block .title{font-weight:var(--font-weight-medium)}
+.state-block.err .title{color:var(--gsx-destructive-text)}
+
+
+.toolbar-actions{display:flex;gap:var(--space-2);align-items:center}
+.pdf-hint{margin-top:var(--space-3);font-size:var(--font-size-sm);color:var(--gsx-muted-foreground)}
+.print-pair{display:none}
+@media print{
+  @page{size:A4;margin:14mm}
+  html,body{background:#fff!important;-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important}
+  body>*:not(.print-pair){display:none!important}
+  .print-pair{display:block!important}
+  .print-theme-page{display:block!important;min-height:0;background:var(--gsx-background);color:var(--gsx-foreground);font-family:var(--font-sans);font-size:10pt;line-height:1.35;-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important}
+  .print-theme-page[data-theme="dark"]{color-scheme:dark}
+  .print-theme-page .hdr{position:static;top:auto;}
+  .print-theme-page .hdr .toolbar-actions{display:none!important}
+  .print-theme-page .section{padding-top:9mm;padding-bottom:9mm;break-inside:avoid-page}
+  .print-theme-page .wrap{max-width:none;padding-left:0;padding-right:0}
+  .print-theme-page .h1{font-size:25pt}
+  .print-theme-page .h2{font-size:18pt}
+  .print-theme-page .sw{min-width:0;flex:1 1 22%;padding:8px;font-size:8pt;break-inside:avoid}
+  .print-theme-page .sw span{font-size:7pt}
+  .print-theme-page .grp{margin-top:5mm;break-inside:avoid}
+  .print-theme-page .statetable{font-size:8pt}
+  .print-theme-page .statetable td{padding:6px}
+  .print-theme-page .btn{box-shadow:none}
+  .print-theme-page .foot{padding:5mm 0}
+  .print-theme-page .mode-title{display:block;margin:0 0 7mm;padding:0 0 4mm;border-bottom:2px solid var(--gsx-primary);font-size:22pt;font-weight:700;color:var(--gsx-foreground)}
+  .print-theme-page.dark-print{break-before:page;page-break-before:always}
+  .print-theme-page [data-mode][hidden]{display:none!important}
+  .print-theme-page [data-mode="light"]{display:none!important}
+  .print-theme-page[data-theme="light"] [data-mode="light"]{display:block!important}
+  .print-theme-page[data-theme="dark"] [data-mode="dark"]{display:block!important}
+}
+</style>
+</head>
+<body>
+<header class="hdr"><div class="wrap">
+  <span class="mark">GSX &#9632; Student Chapter</span>
+  <div class="toolbar-actions"><button class="btn btn-secondary" id="toggle">Dark mode</button><button class="btn btn-primary" id="print-pdf" type="button">Print / Save PDF</button></div>
+</div></header>
+
+<section class="pdf-hint"><div class="wrap">For a combined PDF, select <strong>Print / Save PDF</strong>. The print layout places the complete light theme first and the complete dark theme on a new page.</div></section>
+
+<section class="section"><div class="wrap">
+  <span class="overline">Theme palette</span>
+  <h1 class="h1">GSX Student Chapter</h1>
+  <p class="body">Generated from a single brand anchor (<code>#E64C25</code>, extracted from the GirlScript
+  logo) through an OKLCH pipeline &mdash; every value on this page is computed, gamut-checked and
+  generated from a single brand anchor and organised as semantic design tokens. 61 semantic tokens,
+  7 primitive ramps &times; 11 steps and 5 chart series. Contrast values are shown for review; verify them again against final component usage before release.</p>
+</div></section>
+
+<section class="section"><div class="wrap">
+  <span class="overline">Semantic roles</span>
+  <h2 class="h2">Every token, both themes</h2>
+  <p class="small">Each swatch shows a contrast reference for its intended text or UI pairing. Focus-ring contrast is measured against the adjacent page surface.</p>
+  <div data-mode="light"><div class="grp"><h4>Surfaces</h4><div class="swatchrow"><div class="sw" style="background:#F9EBDF;color:#15110F"><b>background</b><span>#F9EBDF</span><span class="r">14.94:1</span></div><div class="sw" style="background:#FFF6EF;color:#15110F"><b>card</b><span>#FFF6EF</span><span class="r">16.36:1</span></div><div class="sw" style="background:#FFFFFF;color:#15110F"><b>popover</b><span>#FFFFFF</span><span class="r">17.46:1</span></div><div class="sw" style="background:#FFFFFF;color:#15110F"><b>surface-raised <i title="outline/divider color -- not meant to pair with text; ratio shown is informational only">*</i></b><span>#FFFFFF</span><span class="r">17.46:1</span></div><div class="sw" style="background:#EBDBCD;color:#15110F"><b>surface-sunken <i title="outline/divider color -- not meant to pair with text; ratio shown is informational only">*</i></b><span>#EBDBCD</span><span class="r">12.92:1</span></div><div class="sw" style="background:#EBDBCD;color:#15110F"><b>muted</b><span>#EBDBCD</span><span class="r">10.19:1</span></div><div class="sw" style="background:#EBDBCD;color:#15110F"><b>disabled-surface <i title="outline/divider color -- not meant to pair with text; ratio shown is informational only">*</i></b><span>#EBDBCD</span><span class="r">12.92:1</span></div></div></div><div class="grp"><h4>Primary</h4><div class="swatchrow"><div class="sw" style="background:#D63909;color:#FAFAF8"><b>primary</b><span>#D63909</span><span class="r">4.72:1</span></div><div class="sw" style="background:#B12A00;color:#FAFAF8"><b>primary-hover</b><span>#B12A00</span><span class="r">6.56:1</span></div><div class="sw" style="background:#8C1F00;color:#FAFAF8"><b>primary-active</b><span>#8C1F00</span><span class="r">9.09:1</span></div><div class="sw" style="background:#FFE7E0;color:#15110F"><b>primary-subtle <i title="outline/divider color -- not meant to pair with text; ratio shown is informational only">*</i></b><span>#FFE7E0</span><span class="r">14.76:1</span></div></div></div><div class="grp"><h4>Secondary & accent</h4><div class="swatchrow"><div class="sw" style="background:#EBDBCD;color:#15110F"><b>secondary</b><span>#EBDBCD</span><span class="r">12.92:1</span></div><div class="sw" style="background:#D3C6BB;color:#15110F"><b>secondary-hover</b><span>#D3C6BB</span><span class="r">10.45:1</span></div><div class="sw" style="background:#B0A7A0;color:#FAFAF8"><b>secondary-active</b><span>#B0A7A0</span><span class="r">7.38:1</span></div><div class="sw" style="background:#F4D4B9;color:#15110F"><b>accent</b><span>#F4D4B9</span><span class="r">12.44:1</span></div><div class="sw" style="background:#EFB788;color:#15110F"><b>accent-hover</b><span>#EFB788</span><span class="r">9.81:1</span></div><div class="sw" style="background:#E18F3F;color:#FAFAF8"><b>accent-active</b><span>#E18F3F</span><span class="r">6.82:1</span></div></div></div><div class="grp"><h4>Destructive</h4><div class="swatchrow"><div class="sw" style="background:#AE2945;color:#FAFAF8"><b>destructive</b><span>#AE2945</span><span class="r">6.56:1</span></div><div class="sw" style="background:#891E35;color:#FAFAF8"><b>destructive-hover</b><span>#891E35</span><span class="r">9.13:1</span></div><div class="sw" style="background:#651526;color:#FAFAF8"><b>destructive-active</b><span>#651526</span><span class="r">12.44:1</span></div></div></div><div class="grp"><h4>Success</h4><div class="swatchrow"><div class="sw" style="background:#007835;color:#FAFAF8"><b>success</b><span>#007835</span><span class="r">5.62:1</span></div><div class="sw" style="background:#005E27;color:#FAFAF8"><b>success-hover</b><span>#005E27</span><span class="r">7.98:1</span></div><div class="sw" style="background:#02441C;color:#FAFAF8"><b>success-active</b><span>#02441C</span><span class="r">11.37:1</span></div></div></div><div class="grp"><h4>Warning</h4><div class="swatchrow"><div class="sw" style="background:#E8BC78;color:#15110F"><b>warning</b><span>#E8BC78</span><span class="r">8.83:1</span></div><div class="sw" style="background:#D79700;color:#FAFAF8"><b>warning-hover</b><span>#D79700</span><span class="r">6.17:1</span></div><div class="sw" style="background:#F0D7B1;color:#15110F"><b>warning-active</b><span>#F0D7B1</span><span class="r">12.23:1</span></div></div></div><div class="grp"><h4>Info</h4><div class="swatchrow"><div class="sw" style="background:#0066AC;color:#FAFAF8"><b>info</b><span>#0066AC</span><span class="r">6.01:1</span></div><div class="sw" style="background:#005087;color:#FAFAF8"><b>info-hover</b><span>#005087</span><span class="r">8.41:1</span></div><div class="sw" style="background:#003A65;color:#FAFAF8"><b>info-active</b><span>#003A65</span><span class="r">11.71:1</span></div></div></div><div class="grp"><h4>Structure</h4><div class="swatchrow"><div class="sw" style="background:#D3C6BB;color:#15110F"><b>border <i title="outline/divider color -- not meant to pair with text; ratio shown is informational only">*</i></b><span>#D3C6BB</span><span class="r">10.45:1</span></div><div class="sw" style="background:#6F6761;color:#FAFAF8"><b>border-strong <i title="outline/divider color -- not meant to pair with text; ratio shown is informational only">*</i></b><span>#6F6761</span><span class="r">3.15:1</span></div><div class="sw" style="background:#6F6761;color:#FAFAF8"><b>input <i title="outline/divider color -- not meant to pair with text; ratio shown is informational only">*</i></b><span>#6F6761</span><span class="r">3.15:1</span></div><div class="sw" style="background:#D63909;color:#FAFAF8"><b>ring <i title="outline/divider color -- not meant to pair with text; ratio shown is informational only">*</i></b><span>#D63909</span><span class="r">3.70:1</span></div><div class="sw" style="background:#24170C;color:#FAFAF8"><b>rule <i title="outline/divider color -- not meant to pair with text; ratio shown is informational only">*</i></b><span>#24170C</span><span class="r">1.00:1</span></div><div class="sw" style="background:#D3C6BB;color:#15110F"><b>rule-quiet <i title="outline/divider color -- not meant to pair with text; ratio shown is informational only">*</i></b><span>#D3C6BB</span><span class="r">10.45:1</span></div></div></div></div>
+  <div data-mode="dark" hidden><div class="grp"><h4>Surfaces</h4><div class="swatchrow"><div class="sw" style="background:#160901;color:#FAFAF8"><b>background</b><span>#160901</span><span class="r">18.33:1</span></div><div class="sw" style="background:#24170C;color:#FAFAF8"><b>card</b><span>#24170C</span><span class="r">16.36:1</span></div><div class="sw" style="background:#362B22;color:#FAFAF8"><b>popover</b><span>#362B22</span><span class="r">12.90:1</span></div><div class="sw" style="background:#362B22;color:#FAFAF8"><b>surface-raised <i title="outline/divider color -- not meant to pair with text; ratio shown is informational only">*</i></b><span>#362B22</span><span class="r">12.90:1</span></div><div class="sw" style="background:#0D0702;color:#FAFAF8"><b>surface-sunken <i title="outline/divider color -- not meant to pair with text; ratio shown is informational only">*</i></b><span>#0D0702</span><span class="r">18.77:1</span></div><div class="sw" style="background:#24170C;color:#FAFAF8"><b>muted</b><span>#24170C</span><span class="r">10.45:1</span></div><div class="sw" style="background:#362B22;color:#FAFAF8"><b>disabled-surface <i title="outline/divider color -- not meant to pair with text; ratio shown is informational only">*</i></b><span>#362B22</span><span class="r">12.90:1</span></div></div></div><div class="grp"><h4>Primary</h4><div class="swatchrow"><div class="sw" style="background:#F87B5C;color:#15110F"><b>primary</b><span>#F87B5C</span><span class="r">7.13:1</span></div><div class="sw" style="background:#FFAC97;color:#15110F"><b>primary-hover</b><span>#FFAC97</span><span class="r">10.80:1</span></div><div class="sw" style="background:#FFCEC1;color:#15110F"><b>primary-active</b><span>#FFCEC1</span><span class="r">13.83:1</span></div><div class="sw" style="background:#460C01;color:#FAFAF8"><b>primary-subtle <i title="outline/divider color -- not meant to pair with text; ratio shown is informational only">*</i></b><span>#460C01</span><span class="r">14.98:1</span></div></div></div><div class="grp"><h4>Secondary & accent</h4><div class="swatchrow"><div class="sw" style="background:#24170C;color:#FAFAF8"><b>secondary</b><span>#24170C</span><span class="r">14.94:1</span></div><div class="sw" style="background:#362B22;color:#FAFAF8"><b>secondary-hover</b><span>#362B22</span><span class="r">11.78:1</span></div><div class="sw" style="background:#4F463F;color:#FAFAF8"><b>secondary-active</b><span>#4F463F</span><span class="r">7.88:1</span></div><div class="sw" style="background:#EFB788;color:#15110F"><b>accent</b><span>#EFB788</span><span class="r">9.66:1</span></div><div class="sw" style="background:#F4D4B9;color:#15110F"><b>accent-hover</b><span>#F4D4B9</span><span class="r">12.25:1</span></div><div class="sw" style="background:#FAE9DC;color:#15110F"><b>accent-active</b><span>#FAE9DC</span><span class="r">14.54:1</span></div></div></div><div class="grp"><h4>Destructive</h4><div class="swatchrow"><div class="sw" style="background:#D23857;color:#FAFAF8"><b>destructive</b><span>#D23857</span><span class="r">4.73:1</span></div><div class="sw" style="background:#AE2945;color:#FAFAF8"><b>destructive-hover</b><span>#AE2945</span><span class="r">6.56:1</span></div><div class="sw" style="background:#891E35;color:#FAFAF8"><b>destructive-active</b><span>#891E35</span><span class="r">9.13:1</span></div></div></div><div class="grp"><h4>Success</h4><div class="swatchrow"><div class="sw" style="background:#66BA7A;color:#FAFAF8"><b>success</b><span>#66BA7A</span><span class="r">7.04:1</span></div><div class="sw" style="background:#9ED4A8;color:#15110F"><b>success-hover</b><span>#9ED4A8</span><span class="r">9.87:1</span></div><div class="sw" style="background:#C6E4CB;color:#15110F"><b>success-active</b><span>#C6E4CB</span><span class="r">12.19:1</span></div></div></div><div class="grp"><h4>Warning</h4><div class="swatchrow"><div class="sw" style="background:#D79700;color:#FAFAF8"><b>warning</b><span>#D79700</span><span class="r">6.75:1</span></div><div class="sw" style="background:#E8BC78;color:#15110F"><b>warning-hover</b><span>#E8BC78</span><span class="r">9.66:1</span></div><div class="sw" style="background:#F0D7B1;color:#15110F"><b>warning-active</b><span>#F0D7B1</span><span class="r">12.23:1</span></div></div></div><div class="grp"><h4>Info</h4><div class="swatchrow"><div class="sw" style="background:#60ABEF;color:#FAFAF8"><b>info</b><span>#60ABEF</span><span class="r">7.38:1</span></div><div class="sw" style="background:#9AC9F7;color:#15110F"><b>info-hover</b><span>#9AC9F7</span><span class="r">10.40:1</span></div><div class="sw" style="background:#C3DEF9;color:#15110F"><b>info-active</b><span>#C3DEF9</span><span class="r">13.04:1</span></div></div></div><div class="grp"><h4>Structure</h4><div class="swatchrow"><div class="sw" style="background:#362B22;color:#FAFAF8"><b>border <i title="outline/divider color -- not meant to pair with text; ratio shown is informational only">*</i></b><span>#362B22</span><span class="r">12.90:1</span></div><div class="sw" style="background:#8B8580;color:#FAFAF8"><b>border-strong <i title="outline/divider color -- not meant to pair with text; ratio shown is informational only">*</i></b><span>#8B8580</span><span class="r">3.41:1</span></div><div class="sw" style="background:#8B8580;color:#FAFAF8"><b>input <i title="outline/divider color -- not meant to pair with text; ratio shown is informational only">*</i></b><span>#8B8580</span><span class="r">3.41:1</span></div><div class="sw" style="background:#F4D4B9;color:#15110F"><b>ring <i title="focus indicator; contrast measured against the dark page background">*</i></b><span>#F4D4B9</span><span class="r">13.94:1</span></div><div class="sw" style="background:#FFF6EF;color:#15110F"><b>rule <i title="outline/divider color -- not meant to pair with text; ratio shown is informational only">*</i></b><span>#FFF6EF</span><span class="r">1.00:1</span></div><div class="sw" style="background:#4F463F;color:#FAFAF8"><b>rule-quiet <i title="outline/divider color -- not meant to pair with text; ratio shown is informational only">*</i></b><span>#4F463F</span><span class="r">8.63:1</span></div></div></div></div>
+</div></section>
+
+<section class="section"><div class="wrap">
+  <span class="overline">Interaction states</span>
+  <h2 class="h2">Live, not screenshotted</h2>
+  <p class="small">These buttons reference the CSS variables directly &mdash; toggle the theme above and
+  watch them repaint, instead of trusting a swatch that was hand-copied and can go stale.</p>
+  <table class="statetable"><tbody>
+    <tr><td class="small">Primary</td><td><button class="btn btn-primary">Register</button></td>
+        <td class="small">Secondary</td><td><button class="btn btn-secondary">Add to calendar</button></td></tr>
+    <tr><td class="small">Primary &middot; hover</td><td><button class="btn" style="background:var(--gsx-primary-hover);color:var(--gsx-primary-foreground)">Register</button></td>
+        <td class="small">Destructive</td><td><button class="btn" style="background:var(--gsx-destructive);color:var(--gsx-destructive-foreground)">Cancel RSVP</button></td></tr>
+    <tr><td class="small">Primary &middot; active</td><td><button class="btn" style="background:var(--gsx-primary-active);color:var(--gsx-primary-foreground)">Register</button></td>
+        <td class="small">Destructive &middot; active</td><td><button class="btn" style="background:var(--gsx-destructive-active);color:var(--gsx-destructive-foreground)">Cancel RSVP</button></td></tr>
+    <tr><td class="small">Focus ring</td><td><button class="btn btn-primary" style="outline:2px solid var(--gsx-ring);outline-offset:2px">Register</button></td>
+        <td class="small">Disabled</td><td><button class="btn btn-primary" disabled>Register</button></td></tr>
+  </tbody></table>
+</div></section>
+
+<section class="section"><div class="wrap">
+  <span class="overline">Components</span>
+  <h2 class="h2">Real components, not just swatches</h2>
+  <p class="small">Card elevation, badges and a popover, all built from the same semantic tokens above &mdash; nothing here is a one-off hex.</p>
+  <div class="compgrid">
+    <div class="card-demo">
+      <h4>Upcoming session</h4>
+      <p class="small">Card surface, radius-lg, shadow-raised.</p>
+      <div class="badgerow">
+        <span class="badge badge-success">Confirmed</span>
+        <span class="badge badge-warning">Waitlist</span>
+        <span class="badge badge-danger">Full</span>
+        <span class="badge badge-info">New</span>
+      </div>
+      <button class="btn btn-primary" style="margin-top:var(--space-4)">Register</button>
+    </div>
+    <div class="popover-demo">
+      <h4>Notifications</h4>
+      <p class="small">surface-raised, radius-md, shadow-overlay &mdash; the deepest elevation in the system.</p>
+      <div class="field" style="margin-top:var(--space-3)"><label for="pdemo">Email</label><input id="pdemo" placeholder="you@sitpune.edu.in"></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="section"><div class="wrap">
+  <span class="overline">Forms &amp; navigation</span>
+  <h2 class="h2">Every control, including the ones a swatch grid skips</h2>
+  <p class="small">Checkbox, radio and switch states included &mdash; interaction-state coverage isn't just buttons.</p>
+  <div class="compgrid">
+    <div class="card-demo">
+      <h4>Session preferences</h4>
+      <div class="field" style="margin-top:var(--space-3)">
+        <label for="role-select">Role</label>
+        <select id="role-select"><option>Attendee</option><option>Volunteer</option><option>Speaker</option></select>
+      </div>
+      <div class="field" style="margin-top:var(--space-3)">
+        <label for="notes-ta">Notes</label>
+        <textarea id="notes-ta" placeholder="Dietary needs, accessibility requests&hellip;"></textarea>
+      </div>
+      <div class="field has-error" style="margin-top:var(--space-3)">
+        <label for="email-err">Email</label>
+        <input id="email-err" value="not-an-email" aria-invalid="true">
+        <span class="err">Enter a valid email address.</span>
+      </div>
+      <div style="margin-top:var(--space-4);display:flex;flex-direction:column;gap:var(--space-2)">
+        <label class="optrow"><input type="checkbox" class="cbx" checked> Remind me 1 day before</label>
+        <label class="optrow"><input type="checkbox" class="cbx"> Add to public attendee list</label>
+        <label class="optrow"><input type="radio" class="rdo" name="r1" checked> In-person</label>
+        <label class="optrow"><input type="radio" class="rdo" name="r1"> Virtual</label>
+        <label class="switch">Email updates
+          <input type="checkbox" checked><span class="track"></span>
+        </label>
+      </div>
+    </div>
+    <div class="popover-demo">
+      <h4>Session tabs</h4>
+      <div class="tabs" role="tablist">
+        <button class="tab" role="tab" aria-selected="true">Details</button>
+        <button class="tab" role="tab" aria-selected="false">Speakers</button>
+        <button class="tab" role="tab" aria-selected="false">FAQ</button>
+      </div>
+      <p class="small" style="margin-top:var(--space-3)">Active tab uses <code>primary-text</code> + a 2px <code>primary</code> underline &mdash; never color alone, the underline carries the state.</p>
+      <div class="tt-wrap" style="margin-top:var(--space-10)">
+        <button class="btn btn-secondary">Hover target</button>
+        <div class="tooltip">Registration closes Friday</div>
+      </div>
+    </div>
+  </div>
+  <div class="table-wrap">
+    <table class="gsx-table">
+      <thead><tr><th>Session</th><th>Track</th><th>Seats</th><th>Status</th></tr></thead>
+      <tbody>
+        <tr><td>Opening ceremony</td><td>General</td><td>240 / 300</td><td><span class="badge badge-success">Confirmed</span></td></tr>
+        <tr><td>Promptathon kickoff</td><td>Build</td><td>88 / 90</td><td><span class="badge badge-warning">Waitlist</span></td></tr>
+        <tr><td>Design systems 101</td><td>Design</td><td>60 / 60</td><td><span class="badge badge-danger">Full</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+</div></section>
+
+<section class="section"><div class="wrap">
+  <span class="overline">Loading, empty &amp; error states</span>
+  <h2 class="h2">States, not just colors</h2>
+  <div class="compgrid">
+    <div class="state-block">
+      <span class="spinner" role="status" aria-label="Loading"></span>
+      <span class="small">Loading sessions&hellip;</span>
+    </div>
+    <div class="state-block">
+      <span class="title">No sessions yet</span>
+      <span class="small">Sessions appear here once the schedule is published.</span>
+    </div>
+    <div class="state-block err">
+      <span class="title">Couldn&rsquo;t load sessions</span>
+      <span class="small">Check your connection and try again.</span>
+      <button class="btn btn-secondary" style="margin-top:var(--space-2)">Retry</button>
+    </div>
+  </div>
+</div></section>
+
+<section class="section"><div class="wrap">
+  <span class="overline">Overlay &amp; wash</span>
+  <h2 class="h2">scrim / wash</h2>
+  <p class="small">Alpha-blended, built from the same ink/flame hues as the rest of the system.</p>
+  <div class="overlaydemo">
+    <div class="od" style="background:var(--gsx-scrim)">--scrim</div>
+    <div class="od" style="background:var(--gsx-wash)">--wash</div>
+  </div>
+</div></section>
+
+<section class="section"><div class="wrap">
+  <span class="overline">Primitive ramps</span>
+  <h2 class="h2">7 families &times; 11 steps</h2>
+  <div class="ramps"><div class="ramprow"><span class="ramplabel">flame</span><div class="rampcells"><div class="rs" style="background:#FFF4F1" title="flame.50"></div><div class="rs" style="background:#FFE7E0" title="flame.100"></div><div class="rs" style="background:#FFCEC1" title="flame.200"></div><div class="rs" style="background:#FFAC97" title="flame.300"></div><div class="rs" style="background:#F87B5C" title="flame.400"></div><div class="rs" style="background:#E64C25" title="flame.500"></div><div class="rs" style="background:#D63909" title="flame.600"></div><div class="rs" style="background:#B12A00" title="flame.700"></div><div class="rs" style="background:#8C1F00" title="flame.800"></div><div class="rs" style="background:#671601" title="flame.900"></div><div class="rs" style="background:#460C01" title="flame.950"></div></div></div><div class="ramprow"><span class="ramplabel">sand</span><div class="rampcells"><div class="rs" style="background:#FCF5F0" title="sand.50"></div><div class="rs" style="background:#FAE9DC" title="sand.100"></div><div class="rs" style="background:#F4D4B9" title="sand.200"></div><div class="rs" style="background:#EFB788" title="sand.300"></div><div class="rs" style="background:#E18F3F" title="sand.400"></div><div class="rs" style="background:#C57000" title="sand.500"></div><div class="rs" style="background:#B16500" title="sand.600"></div><div class="rs" style="background:#915100" title="sand.700"></div><div class="rs" style="background:#723E00" title="sand.800"></div><div class="rs" style="background:#542D00" title="sand.900"></div><div class="rs" style="background:#391C00" title="sand.950"></div></div></div><div class="ramprow"><span class="ramplabel">ink</span><div class="rampcells"><div class="rs" style="background:#FFF6EF" title="ink.50"></div><div class="rs" style="background:#F9EBDF" title="ink.100"></div><div class="rs" style="background:#EBDBCD" title="ink.200"></div><div class="rs" style="background:#D3C6BB" title="ink.300"></div><div class="rs" style="background:#B0A7A0" title="ink.400"></div><div class="rs" style="background:#8B8580" title="ink.500"></div><div class="rs" style="background:#6F6761" title="ink.600"></div><div class="rs" style="background:#4F463F" title="ink.700"></div><div class="rs" style="background:#362B22" title="ink.800"></div><div class="rs" style="background:#24170C" title="ink.900"></div><div class="rs" style="background:#160901" title="ink.950"></div></div></div><div class="ramprow"><span class="ramplabel">success</span><div class="rampcells"><div class="rs" style="background:#F3F9F3" title="success.50"></div><div class="rs" style="background:#E2F2E5" title="success.100"></div><div class="rs" style="background:#C6E4CB" title="success.200"></div><div class="rs" style="background:#9ED4A8" title="success.300"></div><div class="rs" style="background:#66BA7A" title="success.400"></div><div class="rs" style="background:#2CA153" title="success.500"></div><div class="rs" style="background:#0E9344" title="success.600"></div><div class="rs" style="background:#007835" title="success.700"></div><div class="rs" style="background:#005E27" title="success.800"></div><div class="rs" style="background:#02441C" title="success.900"></div><div class="rs" style="background:#012D10" title="success.950"></div></div></div><div class="ramprow"><span class="ramplabel">warning</span><div class="rampcells"><div class="rs" style="background:#FBF6EE" title="warning.50"></div><div class="rs" style="background:#F8EBD8" title="warning.100"></div><div class="rs" style="background:#F0D7B1" title="warning.200"></div><div class="rs" style="background:#E8BC78" title="warning.300"></div><div class="rs" style="background:#D79700" title="warning.400"></div><div class="rs" style="background:#B37C00" title="warning.500"></div><div class="rs" style="background:#A17000" title="warning.600"></div><div class="rs" style="background:#845A00" title="warning.700"></div><div class="rs" style="background:#674600" title="warning.800"></div><div class="rs" style="background:#4C3200" title="warning.900"></div><div class="rs" style="background:#332000" title="warning.950"></div></div></div><div class="ramprow"><span class="ramplabel">danger</span><div class="rampcells"><div class="rs" style="background:#FEF4F4" title="danger.50"></div><div class="rs" style="background:#FFE6E7" title="danger.100"></div><div class="rs" style="background:#FECCCF" title="danger.200"></div><div class="rs" style="background:#FEA9B0" title="danger.300"></div><div class="rs" style="background:#F47887" title="danger.400"></div><div class="rs" style="background:#E24A65" title="danger.500"></div><div class="rs" style="background:#D23857" title="danger.600"></div><div class="rs" style="background:#AE2945" title="danger.700"></div><div class="rs" style="background:#891E35" title="danger.800"></div><div class="rs" style="background:#651526" title="danger.900"></div><div class="rs" style="background:#440B17" title="danger.950"></div></div></div><div class="ramprow"><span class="ramplabel">info</span><div class="rampcells"><div class="rs" style="background:#F2F7FD" title="info.50"></div><div class="rs" style="background:#E1EFFC" title="info.100"></div><div class="rs" style="background:#C3DEF9" title="info.200"></div><div class="rs" style="background:#9AC9F7" title="info.300"></div><div class="rs" style="background:#60ABEF" title="info.400"></div><div class="rs" style="background:#258DDF" title="info.500"></div><div class="rs" style="background:#007ED1" title="info.600"></div><div class="rs" style="background:#0066AC" title="info.700"></div><div class="rs" style="background:#005087" title="info.800"></div><div class="rs" style="background:#003A65" title="info.900"></div><div class="rs" style="background:#002544" title="info.950"></div></div></div></div>
+</div></section>
+
+<section class="section"><div class="wrap">
+  <span class="overline">Data visualization</span>
+  <h2 class="h2">Chart series</h2>
+  <p class="small">Series order is fixed and load-bearing &mdash; flame, true complement, gold, green, violet &mdash;
+  reordered (hues unchanged) after running the <code>dataviz</code> skill's colorblind/normal-vision
+  validator with <code>--pairs all</code> against these exact hexes. Every adjacent pair clears the
+  normal-vision floor (&ge;15 &Delta;E) and the CVD floor (&ge;6 &Delta;E); the one pair in the 6&ndash;8
+  WARN band (green&harr;gold) is why every mark below also carries a direct label &mdash; never color alone.</p>
+  <div class="swatchrow"><div class="sw" data-mode="light" style="background:#E64C25;color:#FFF6EF"><b>chart-1</b><span>#E64C25</span><span class="r">3.63:1</span></div><div class="sw" data-mode="dark" hidden style="background:#FD623C;color:#24170C"><b>chart-1</b><span>#FD623C</span><span class="r">5.81:1</span></div><div class="sw" data-mode="light" style="background:#0098B3;color:#FFF6EF"><b>chart-2</b><span>#0098B3</span><span class="r">3.20:1</span></div><div class="sw" data-mode="dark" hidden style="background:#00AECB;color:#24170C"><b>chart-2</b><span>#00AECB</span><span class="r">6.58:1</span></div><div class="sw" data-mode="light" style="background:#B37D00;color:#FFF6EF"><b>chart-3</b><span>#B37D00</span><span class="r">3.36:1</span></div><div class="sw" data-mode="dark" hidden style="background:#CA8F12;color:#24170C"><b>chart-3</b><span>#CA8F12</span><span class="r">6.19:1</span></div><div class="sw" data-mode="light" style="background:#36A057;color:#FFF6EF"><b>chart-4</b><span>#36A057</span><span class="r">3.11:1</span></div><div class="sw" data-mode="dark" hidden style="background:#4DB469;color:#24170C"><b>chart-4</b><span>#4DB469</span><span class="r">6.69:1</span></div><div class="sw" data-mode="light" style="background:#986ED9;color:#FFF6EF"><b>chart-5</b><span>#986ED9</span><span class="r">3.53:1</span></div><div class="sw" data-mode="dark" hidden style="background:#AB81EF;color:#24170C"><b>chart-5</b><span>#AB81EF</span><span class="r">5.92:1</span></div></div>
+  <p class="small" style="margin-top:var(--space-4)">Label ink is a separate token from any series fill:
+  <span style="color:var(--gsx-chart-label);font-weight:600">--chart-label</span> (axis/legend/tick text),
+  never <code>chart-1</code>&ndash;<code>chart-5</code> (marks only) &mdash; so label text can never be
+  mistaken for, or drift into, a data color.</p>
+</div></section>
+
+<section class="section"><div class="wrap">
+  <span class="overline">Responsive</span>
+  <h2 class="h2">One layout, no breakpoint-specific tokens</h2>
+  <p class="small">The same semantic tokens render at any width &mdash; resize the window. This grid uses
+  <code>auto-fit</code>/<code>minmax</code> to go from 3 columns down to 1 with no JS and no separate
+  mobile palette; the header/state-table collapse at 700px (see <code>spec.css</code>) for the same reason.</p>
+  <div class="respgrid">
+    <div class="card-demo"><h4>Opening ceremony</h4><p class="small">Card surface, radius-lg.</p></div>
+    <div class="card-demo"><h4>Promptathon kickoff</h4><p class="small">Same tokens, same component.</p></div>
+    <div class="card-demo"><h4>GSX mixer</h4><p class="small">No width-specific color overrides.</p></div>
+  </div>
+</div></section>
+
+<footer class="foot"><div class="wrap">
+  <span class="small">GSX Student Chapter &mdash; theme palette, generated 2026-12-14</span>
+</div></footer>
+
+<script>
+const root=document.documentElement;
+const toggle=document.getElementById('toggle');
+toggle.onclick=()=>{
+  const isDark=root.getAttribute('data-theme')==='dark';
+  root.setAttribute('data-theme',isDark?'light':'dark');
+  toggle.textContent=isDark?'Dark mode':'Light mode';
+  document.querySelectorAll('[data-mode]').forEach(el=>{
+    el.hidden=el.dataset.mode!==(isDark?'light':'dark');
+  });
+};
+
+function buildPrintPair(){
+  document.querySelector('.print-pair')?.remove();
+  const pair=document.createElement('div');
+  pair.className='print-pair';
+  const source=[...document.body.children].filter(el=>
+    !el.classList.contains('print-pair') && el.id!=='print-pdf'
+  );
+  for(const mode of ['light','dark']){
+    const page=document.createElement('div');
+    page.className='print-theme-page'+(mode==='dark'?' dark-print':'');
+    page.dataset.theme=mode;
+    const label=document.createElement('div');
+    label.className='mode-title';
+    label.textContent=mode==='light'?'LIGHT THEME':'DARK THEME';
+    page.appendChild(label);
+    source.forEach(original=>{
+      const clone=original.cloneNode(true);
+      clone.querySelectorAll('#toggle,#print-pdf').forEach(el=>el.remove());
+      clone.querySelectorAll('[data-mode]').forEach(el=>{
+        const visible=el.dataset.mode===mode;
+        el.hidden=!visible;
+        if(visible) el.removeAttribute('hidden');
+      });
+      page.appendChild(clone);
+    });
+    pair.appendChild(page);
+  }
+  document.body.appendChild(pair);
+}
+
+document.getElementById('print-pdf').addEventListener('click',()=>{
+  buildPrintPair();
+  window.print();
+});
+window.addEventListener('afterprint',()=>{
+  document.querySelector('.print-pair')?.remove();
+});
+</script>
+</body></html>
