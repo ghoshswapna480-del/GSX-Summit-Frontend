@@ -2,79 +2,73 @@
 
 # GSX Student Chapter · Frontend resource hub
 
-## MOST IMPORTANT — Watch the Git and GitHub tutorial first
+Welcome to **GSX Innovation Summit 2027**, backed by GirlScript Foundation.
+
+**Use a coding agent such as Codex or Claude Code for frontend tasks.** You describe what a visitor should be able to do. The agent writes the code and runs checks. You try the result, request fixes and decide what’s ready for review.
+
+| Section | Jump to |
+| --- | --- |
+| [1. Basic](#1-basic) | [Git and GitHub](#git-and-github) · [Claude Code access](#claude-code-access) · [First prompt](#start-with-a-coding-agent) · [Roadmap](#learning-roadmap) · [UI and UX](#ui-and-ux-design) · [Practice card](#practice-card) · [DeepSeek](#optional-practice-with-local-deepseek) |
+| [2. Our Project Requirements](#2-our-project-requirements) | [Project files](#project-reference-files) · [Frontend](#frontend-development) · [Fonts](#font-library) · [Pairings](#font-pairings) · [GSX colours](#gsx-official-palette) · [Chapter colours](#gsx-student-chapter-palette) · [Review checklist](#review-checklist) |
+
+## 1. Basic
+
+### Git and GitHub
+
+**Watch the Git and GitHub tutorial first.**
 
 [![Watch CodeWithHarry’s beginner Git and GitHub tutorial in Hindi](https://i.ytimg.com/vi/AB3J8ufDYHQ/mqdefault.jpg)](https://youtu.be/AB3J8ufDYHQ?si=XRKbbv-wQbFlIhYD)
 
 [Complete Git and GitHub Tutorial for Beginners in Hindi · CodeWithHarry](https://youtu.be/AB3J8ufDYHQ?si=XRKbbv-wQbFlIhYD)
 
-Welcome to **GSX Innovation Summit 2027**, backed by GirlScript Foundation.
+**Git** records snapshots called commits. A **branch** gives you a place to work independently. On **GitHub**, a pull request lets teammates review your branch before merging it.
 
-**Use a coding agent such as Codex or Claude Code for frontend tasks.** You describe what a visitor should be able to do. The agent writes the code and runs checks. You try the result, request fixes and decide what’s ready for review.
+<details>
+<summary>Review the changes and prepare a pull request with your agent</summary>
 
-## Start with a coding agent
+Ask for a review before publishing anything.
 
-New to Claude Code? Start with the [video and setup choices](#claude-code-and-a-local-deepseek-api), then return here.
+> Show the diff (the lines that changed), including any new files. Explain each change in plain language. Compare the result with my original task. List checks that passed, failed or were skipped. Draft a pull request with steps a teammate can repeat. Don’t publish yet.
 
-Open the project folder in your agent. If you don’t have a local copy, open a workspace for your projects and send this first.
+Check the preview yourself and read the [review checklist](#review-checklist). If you find a problem, describe what you expected, what happened and how to reproduce it. Ask the agent to fix it and rerun the affected checks.
 
-> Clone https://github.com/parthdubz/GSX-Summit-Frontend.git into a new folder if it isn’t already here. If a checkout exists, verify its remote and reuse it. Show me the folder, current branch and any local changes. Leave existing work untouched.
+When you’re satisfied, send this prompt for your assigned feature.
 
-Then open the checkout and paste this prompt. Replace the bracketed text with one assigned task, or use the [practice card](#practice-card) if you’re learning.
+> Confirm the current feature branch and remote. Stage only the files I reviewed, commit them and push the feature branch. Open a draft pull request against the chapter repository’s default branch and share its URL. If you lack access, explain which step remains. Do not merge.
 
-```text
-Read the README and project instructions. Inspect the files and available scripts.
-My task is [describe one change and who it helps].
-Summarise what exists, what you would change and how you would test it.
-Flag missing designs, content or dependencies. Don’t invent event details.
-Wait for me to review the plan before editing.
-```
+If you contribute through a fork, have the agent push to your fork and target the chapter repository for review.
 
-Share approved designs and public copy with the agent. Keep credentials, private participant records and secret environment files out of prompts and screenshots.
+</details>
 
-## Project reference files
+### Claude Code access
 
-| File | When to use it |
-| --- | --- |
-| [Frontend brief](docs/frontend-info.md) | Give your agent the scope, planned stack and release targets before it proposes changes. |
-| [Student Chapter palette · PDF](docs/gsx-student-chapter-palette.pdf) | Review light and dark colours side by side with your design. |
-| [Interactive palette · HTML](docs/gsx-theme-palette1.4.html) | Download the file and open it in a browser to switch themes and inspect component states. |
+- **Already have working Claude Code access through Anthropic?** Keep your existing setup. Skip FreeLLMAPI and [open the project in your agent](#start-with-a-coding-agent).
+- **No direct Claude Code access?** Complete the [FreeLLMAPI setup with Groq](#freellmapi-setup-for-claude-code) below before starting your task. Claude Desktop will send requests to the provider you configure. Its free tier has usage limits.
 
-## Contents
-
-1. [Start with a coding agent](#start-with-a-coding-agent) · [FreeLLMAPI + Groq](#video-setup-with-freellmapi-and-groq) · [Local setup](#run-deepseek-locally) · [Learning roadmap](#learning-roadmap)
-2. [UI and UX design](#ui-and-ux-design)
-3. [Frontend development](#frontend-development)
-4. [Git and GitHub](#git-and-github)
-5. [Font library](#font-library) and [pairings](#font-pairings)
-6. [GSX official palette](#gsx-official-palette)
-7. [GSX Student Chapter palette](#gsx-student-chapter-palette)
-8. [Review checklist](#review-checklist)
-
-## Claude Code and a local DeepSeek API
+### FreeLLMAPI setup for Claude Code
 
 [![Watch ReachMora’s Claude Code for FREE tutorial on YouTube](https://i.ytimg.com/vi/UdKBjAnfPfE/mqdefault.jpg)](https://youtu.be/UdKBjAnfPfE?si=aYOJVR9GESBhnoBt)
 
 [Claude Code for FREE · ReachMora](https://youtu.be/UdKBjAnfPfE?si=aYOJVR9GESBhnoBt)
 
-### Video setup with FreeLLMAPI and Groq
+#### Video setup with FreeLLMAPI and Groq
 
-The video uses **Groq** (ends in **q**) and Google AI Studio. **Grok** (ends in **k**) is an xAI product. For the video walkthrough, start with Groq. If you want to run entirely on your computer, skip to [local DeepSeek](#run-deepseek-locally).
+The video uses **Groq** (ends in **q**) and Google AI Studio. **Grok** (ends in **k**) is an xAI product. For the video walkthrough, start with Groq.
 
-#### 1. Get a Groq key
+##### 1. Get a Groq key
 
 1. Sign in to [Groq Console](https://console.groq.com/keys) and select your project.
 2. Choose **Create API Key**, name it `gsx-practice` and copy it into a password manager. Check your [free plan limits](https://console.groq.com/docs/rate-limits) before starting.
 3. Optionally, create a Gemini key in [Google AI Studio](https://aistudio.google.com/apikey). Check the selected project's billing and quotas first. One working provider is enough to begin.
 
-#### 2. Connect the key to FreeLLMAPI
+##### 2. Connect the key to FreeLLMAPI
 
 1. Install the [FreeLLMAPI desktop app](https://github.com/tashfeenahmed/freellmapi#desktop-app) and open its dashboard from the tray. Keep the app running.
 2. Open **Keys**, select **Groq**, add your Groq key and save. If you created a Gemini key, add it separately under Google. Only enable providers you trust with your prompts and project files.
 3. In the dashboard playground, choose an available Groq model and ask it to reply with “Ready”. Check which provider answered. If you reach a quota, wait for it to reset.
 4. Copy the **unified API key** from the Keys page. This is the key Claude Desktop will use. Keep both keys out of chat messages, screenshots, source files and Git.
 
-#### 3. Enable Developer Mode in Claude Desktop
+##### 3. Enable Developer Mode in Claude Desktop
 
 1. Open [Claude Desktop](https://claude.com/download). Choose **Help → Troubleshooting → Enable Developer Mode**, then **Developer → Configure Third-Party Inference**.
 2. In Setup, select **Gateway**. From the FreeLLMAPI tray, choose **Copy Claude URL** and paste it into **Gateway base URL**. The desktop default is `http://127.0.0.1:31415`. A separate server installation defaults to `http://localhost:3001`. Leave off `/v1`.
@@ -93,11 +87,74 @@ If the gateway is unreachable, reopen FreeLLMAPI and copy its Claude URL again. 
 
 </details>
 
-### Local alternative with Ollama
+[Continue to the first agent prompt](#start-with-a-coding-agent)
+
+### Start with a coding agent
+
+Open the project folder in your agent. If you don’t have a local copy, open a workspace for your projects and send this first.
+
+> Clone https://github.com/parthdubz/GSX-Summit-Frontend.git into a new folder if it isn’t already here. If a checkout exists, verify its remote and reuse it. Show me the folder, current branch and any local changes. Leave existing work untouched.
+
+Then open the checkout and paste this prompt. Replace the bracketed text with one assigned task, or use the [practice card](#practice-card) if you’re learning.
+
+```text
+Read the README and project instructions. Inspect the files and available scripts.
+My task is [describe one change and who it helps].
+Summarise what exists, what you would change and how you would test it.
+Flag missing designs, content or dependencies. Don’t invent event details.
+Wait for me to review the plan before editing.
+```
+
+Share approved designs and public copy with the agent. Keep credentials, private participant records and secret environment files out of prompts and screenshots.
+
+### Learning roadmap
+
+| Step | Ask the agent to… | Your part |
+| --- | --- | --- |
+| 1 · Explore | Explain the relevant files and what already works. | Confirm the task and intended audience. |
+| 2 · Design | Compare two layouts on a phone. | Choose the one that makes the main action clear. |
+| 3 · Build | Implement the agreed scope on a feature branch. | Review the preview and changed files. |
+| 4 · Test | Run available checks and explain failures. | Try the keyboard, zoom and both themes yourself. |
+| 5 · Share | Draft a pull request with evidence. | Approve the changes and request teammate review. |
+
+### UI and UX design
+
+[![Watch the beginner UI/UX design course by Lets Uncover](https://i.ytimg.com/vi/truRwcI7-kg/mqdefault.jpg)](https://youtu.be/truRwcI7-kg?si=G9aHUPCmOixq9o7q)
+
+[UI/UX Design Full Course for Beginners 2025 · Lets Uncover](https://youtu.be/truRwcI7-kg?si=G9aHUPCmOixq9o7q)
+
+Start here before choosing colours. **User experience (UX)** covers the steps someone takes to reach a goal. **User interface (UI)** covers the controls, text and layout they use along the way.
+
+Ask the agent for two wireframes (simple layout sketches), one with the session title first and one with the date first. Ask a friend, “Can you attend this session after class?” Watch where they look first. Use their answer to decide what needs more emphasis.
+
+### Practice card
+
+This exercise works even while the repository contains only documentation and assets. Give the agent this prompt in a separate practice workspace.
+
+```text
+Create a standalone index.html for a fictional workshop in this practice folder.
+Label it “Practice only”. Include a long title, a sample time and a link
+to registration instructions on the same page. Do not collect information.
+Use semantic HTML, responsive CSS, light and dark colours from the chapter
+table I attached, and a visible keyboard focus outline.
+Preview at 360px and 1280px if possible. Tell me how to open the file,
+what you actually tested and how HTML and CSS each contribute.
+Keep this demo out of the Summit repository.
+```
+
+Attach the [chapter palette](#gsx-student-chapter-palette) to the prompt. Open the preview and press Tab, then Enter. Can you find the link and reach the instructions? If the title gets cut off, send a specific follow-up.
+
+> At 360px the title covers the time. Reproduce the overlap, fix the layout without shortening the title, then check both widths again. Show me what changed.
+
+### Optional practice with local DeepSeek
+
+<details>
+<summary>Explore the Ollama API after completing your project setup</summary>
+
 
 **Want to practise without paying per request?** Run a model on your computer with Ollama. Claude Code provides the coding interface, and the local model generates the answers. This setup uses your computer’s memory and processing power. It doesn’t include free access to Anthropic’s hosted Claude models. [DeepSeek’s hosted API](https://api-docs.deepseek.com/quick_start/pricing/) also bills by usage.
 
-### Run DeepSeek locally
+#### Run DeepSeek locally
 
 1. [Install Ollama](https://ollama.com/download) and open it. On Windows, open PowerShell after installation.
 2. Download [DeepSeek R1 7B](https://ollama.com/library/deepseek-r1:7b) with the command below. Allow several GB for the download.
@@ -121,7 +178,7 @@ $result.response
 
 A text answer confirms the local API works. If the connection fails, start Ollama and retry. If the model is missing, check `ollama list` and compare the name with the one in the request. Keep this endpoint on your own machine.
 
-### Connect Claude Code
+#### Connect Claude Code
 
 Install [Claude Code](https://code.claude.com/docs/en/setup), open a terminal in the project folder and run the [Ollama launcher](https://docs.ollama.com/integrations/claude-code).
 
@@ -135,27 +192,22 @@ Confirm the selected model is local. Try this read-only task first.
 
 Check that the agent actually reads the file. A successful chat response alone doesn’t confirm tool support. If file access fails, run `ollama launch claude` and select a local model with tool support. Ollama recommends a context window of at least 64K tokens for coding, which can require substantial memory. If your machine struggles, use the local API for short questions and a working agent for repository edits.
 
-## Learning roadmap
 
-| Step | Ask the agent to… | Your part |
-| --- | --- | --- |
-| 1 · Explore | Explain the relevant files and what already works. | Confirm the task and intended audience. |
-| 2 · Design | Compare two layouts on a phone. | Choose the one that makes the main action clear. |
-| 3 · Build | Implement the agreed scope on a feature branch. | Review the preview and changed files. |
-| 4 · Test | Run available checks and explain failures. | Try the keyboard, zoom and both themes yourself. |
-| 5 · Share | Draft a pull request with evidence. | Approve the changes and request teammate review. |
+</details>
 
-## UI and UX design
+## 2. Our Project Requirements
 
-[![Watch the beginner UI/UX design course by Lets Uncover](https://i.ytimg.com/vi/truRwcI7-kg/mqdefault.jpg)](https://youtu.be/truRwcI7-kg?si=G9aHUPCmOixq9o7q)
+Before asking your agent to edit files, share the frontend brief and the relevant design references. Keep the first release focused on the public website.
 
-[UI/UX Design Full Course for Beginners 2025 · Lets Uncover](https://youtu.be/truRwcI7-kg?si=G9aHUPCmOixq9o7q)
+### Project reference files
 
-Start here before choosing colours. **User experience (UX)** covers the steps someone takes to reach a goal. **User interface (UI)** covers the controls, text and layout they use along the way.
+| File | When to use it |
+| --- | --- |
+| [Frontend brief](docs/frontend-info.md) | Give your agent the scope, planned stack and release targets before it proposes changes. |
+| [Student Chapter palette · PDF](docs/gsx-student-chapter-palette.pdf) | Review light and dark colours side by side with your design. |
+| [Interactive palette · HTML](docs/gsx-theme-palette1.4.html) | Download the file and open it in a browser to switch themes and inspect component states. |
 
-Ask the agent for two wireframes (simple layout sketches), one with the session title first and one with the date first. Ask a friend, “Can you attend this session after class?” Watch where they look first. Use their answer to decide what needs more emphasis.
-
-## Frontend development
+### Frontend development
 
 **Phase 1 is the priority.** Build the public site first. Keep event content configurable so the participant platform and competition tools can use the same application later.
 
@@ -165,26 +217,7 @@ Ask the agent for two wireframes (simple layout sketches), one with the session 
 | 2 · Participants | Google sign-in, profiles, solo and duo registration, invitations, review, submission, dashboard and learning resources. |
 | 3 · Competition | Round briefs, submissions, evaluation, qualification, leaderboards, results, Grand Finale and admin controls. |
 
-### Practice card
-
-This exercise works even while the repository contains only documentation and assets. Give the agent this prompt in a separate practice workspace.
-
-```text
-Create a standalone index.html for a fictional workshop in this practice folder.
-Label it “Practice only”. Include a long title, a sample time and a link
-to registration instructions on the same page. Do not collect information.
-Use semantic HTML, responsive CSS, light and dark colours from the chapter
-table I attached, and a visible keyboard focus outline.
-Preview at 360px and 1280px if possible. Tell me how to open the file,
-what you actually tested and how HTML and CSS each contribute.
-Keep this demo out of the Summit repository.
-```
-
-Attach the [chapter palette](#gsx-student-chapter-palette) to the prompt. Open the preview and press Tab, then Enter. Can you find the link and reach the instructions? If the title gets cut off, send a specific follow-up.
-
-> At 360px the title covers the time. Reproduce the overlap, fix the layout without shortening the title, then check both widths again. Show me what changed.
-
-### Implement an assigned feature
+#### Implement an assigned feature
 
 Once the application exists and you’ve reviewed the plan, continue in the project checkout.
 
@@ -200,7 +233,7 @@ Leave the changes uncommitted for my review.
 
 ![A tiny CSS change sends the Register button sliding across the page.](assets/tiny-css-change.gif)
 
-### Planned technology stack
+#### Planned technology stack
 
 | Technology | Purpose |
 |---|---|
@@ -221,7 +254,7 @@ Prefer CSS and Tailwind transitions for simple animations. GSAP should only be i
 
 **This checkout contains documentation and assets.** The npm commands below need a package.json with the planned scripts. Until the app is added, use the practice card above.
 
-#### Prerequisites
+##### Prerequisites
 
 Start with these tools.
 
@@ -230,13 +263,13 @@ Start with these tools.
 - Git.
 - A code editor such as Visual Studio Code.
 
-#### Agent setup prompt
+##### Agent setup prompt
 
 > Inspect the lockfile, package manager and package.json scripts. Check that the required tools are installed. If this is an npm project, use npm ci with a matching lockfile or npm install if there is no lockfile. Start the development server with npm run dev if defined. Share the actual preview URL and explain any errors. Avoid unrelated dependency updates.
 
 The commands below are a reference for reading the agent’s output.
 
-#### Available Scripts
+##### Available Scripts
 
 | Command | Description |
 |---|---|
@@ -249,7 +282,7 @@ Additional scripts may be introduced as the project develops.
 
 ---
 
-### Suggested Project Structure
+#### Suggested Project Structure
 
 ```text
 project/
@@ -294,7 +327,7 @@ The actual GirlScript logo is the primary branding reference.
 
 The approved colour-scheme PDF is the definitive reference for the website's visual palette. It contains both the light and dark themes.
 
-#### Design Principles
+##### Design Principles
 - Modern and minimalistic.
 - Professional and slightly futuristic.
 - Consistent branding.
@@ -309,7 +342,7 @@ Both light and dark themes should be supported while maintaining readability and
 
 Significant deviations from the approved branding or colour scheme should be discussed and approved before implementation.
 
-#### Animations
+##### Animations
 Keep animations simple and purposeful.
 
 Examples:
@@ -321,7 +354,7 @@ Examples:
 
 Avoid complicated 3D effects, excessive scroll-triggered animations and unnecessary visual effects. Respect reduced-motion preferences.
 
-#### Code Quality
+##### Code Quality
 - Use TypeScript throughout the application.
 - Prefer reusable components.
 - Keep components focused and maintainable.
@@ -330,11 +363,11 @@ Avoid complicated 3D effects, excessive scroll-triggered animations and unnecess
 - Use meaningful variable and component names.
 - Keep dependencies to a minimum.
 
-#### Responsive Design
+##### Responsive Design
 
 The website must work across desktop, laptop, tablet and mobile devices. Mobile layouts should be designed alongside desktop layouts rather than treated as an afterthought.
 
-#### Accessibility
+##### Accessibility
 
 Target WCAG 2.2 AA.
 
@@ -347,7 +380,7 @@ Requirements include:
 - Appropriate image alternatives.
 - Reduced-motion support.
 
-#### Performance
+##### Performance
 - Optimize images and fonts.
 - Lazy-load noncritical assets.
 - Avoid unnecessary client-side JavaScript.
@@ -378,7 +411,7 @@ Exact approved email domains must be confirmed before authentication is implemen
 
 ---
 
-### Competition Structure
+#### Competition Structure
 
 The Promptathon is planned in three rounds.
 
@@ -398,9 +431,9 @@ The number of qualifying teams should be controlled through the backend.
 
 ---
 
-### Leaderboards & Content
+#### Leaderboards & Content
 
-#### Leaderboards
+##### Leaderboards
 - Separate leaderboard for each round.
 - Backend-controlled unlocking.
 - Optional round-specific reveal videos.
@@ -409,7 +442,7 @@ The number of qualifying teams should be controlled through the backend.
 - Top-three podium presentation.
 - Logged-in participant's own team ranking.
 
-#### Content Hub
+##### Content Hub
 
 The resource page can include these materials.
 - Tutorials.
@@ -424,28 +457,7 @@ Videos should use streaming or embedded playback without providing direct downlo
 
 </details>
 
-## Git and GitHub
-
-**Git** records snapshots called commits. A **branch** gives you a place to work independently. On **GitHub**, a pull request lets teammates review your branch before merging it.
-
-<details>
-<summary>Review the changes and prepare a pull request with your agent</summary>
-
-Ask for a review before publishing anything.
-
-> Show the diff (the lines that changed), including any new files. Explain each change in plain language. Compare the result with my original task. List checks that passed, failed or were skipped. Draft a pull request with steps a teammate can repeat. Don’t publish yet.
-
-Check the preview yourself and read the [review checklist](#review-checklist). If you find a problem, describe what you expected, what happened and how to reproduce it. Ask the agent to fix it and rerun the affected checks.
-
-When you’re satisfied, send this prompt for your assigned feature.
-
-> Confirm the current feature branch and remote. Stage only the files I reviewed, commit them and push the feature branch. Open a draft pull request against the chapter repository’s default branch and share its URL. If you lack access, explain which step remains. Do not merge.
-
-If you contribute through a fork, have the agent push to your fork and target the chapter repository for review.
-
-</details>
-
-## Font library
+### Font library
 
 Each image shows the same sample in the actual typeface. Select a family name to try your own text on Google Fonts.
 
@@ -459,7 +471,7 @@ Each image shows the same sample in the actual typeface. Select a family name to
 | [Edu VIC WA NT Hand](https://fonts.google.com/specimen/Edu+VIC+WA+NT+Hand?preview.script=Latn)<br>![Edu VIC WA NT Hand sample](assets/type/edu.png) | Sloping handwriting. Use for a short annotation beside a sketch. |
 | [Indie Flower](https://fonts.google.com/specimen/Indie+Flower?preview.script=Latn)<br>![Indie Flower sample](assets/type/indie.png) | Loose, rounded handwriting. Try a playful caption on a workshop poster. |
 
-## Font pairings
+### Font pairings
 
 | Project | Heading or accent | Supporting text |
 | --- | --- | --- |
@@ -470,11 +482,11 @@ Each image shows the same sample in the actual typeface. Select a family name to
 
 Test the longest real title on a phone before settling on a pairing. A single family with two weights can also give a small card enough hierarchy.
 
-## GSX official palette
+### GSX official palette
 
 The Student Chapter palette identifies **GirlScript orange** ![#E64C25 swatch](assets/palette/e64c25.png) `#E64C25` as the colour sampled from the GirlScript logo. Use the approved logo artwork as the brand reference. Both supplied files document the chapter theme, so a separate official GSX colour set is unconfirmed.
 
-## GSX Student Chapter palette
+### GSX Student Chapter palette
 
 The chapter PDF and its HTML source (`gsx-theme-palette1.4.html`) describe one theme with light and dark modes. Each **role** names a job a colour does. Use `--gsx-primary` for Register and `--gsx-secondary` for Add to calendar. The theme selects the shade for you.
 
@@ -545,7 +557,7 @@ Keep the sequence orange, teal, gold, green and violet. Label each series direct
 
 </details>
 
-## Review checklist
+### Review checklist
 
 - [ ] Read the page without images. Can you still identify the session and next step?
 - [ ] Check text contrast in light and dark modes. Pair colour cues with words such as “Sold out”.
@@ -554,7 +566,7 @@ Keep the sequence orange, teal, gold, green and violet. Label each series direct
 - [ ] Check destinations, dates and time zones. Remove sample details before publishing.
 - [ ] Review the staged diff for unrelated files, private data and credentials.
 
-### Before merging application changes
+#### Before merging application changes
 
 Use a focused branch such as `feature/hero-section` or `fix/navbar-responsive`. Test locally, run lint and type checks, build for production and get a review before merging. Keep the main branch deployable. Exclude secrets, private environment files and participant data.
 
@@ -595,7 +607,7 @@ Progress should be reported every two days, with weekly team-lead meetings.
 
 ---
 
-### Important Notes
+#### Important Notes
 
 - Do not invent event dates, speakers, rewards or other public information.
 - Use only approved branding and media assets.
@@ -606,7 +618,7 @@ Progress should be reported every two days, with weekly team-lead meetings.
 
 </details>
 
-## Your first contribution
+### Your first contribution
 
 Start with the [practice card](#practice-card). Once you can explain why it works, give your agent one assigned task and use the same review process.
 
