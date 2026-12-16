@@ -2,15 +2,31 @@
 
 # GSX Student Chapter · Frontend resource hub
 
-Welcome to **GSX Innovation Summit 2027**, backed by GirlScript Foundation. Start with one small part of the public website. Build an event card. By the end, a visitor should be able to find the date, understand the session and register from a phone.
+Welcome to **GSX Innovation Summit 2027**, backed by GirlScript Foundation.
 
-## About this hub
+**Use a coding agent such as Codex or Claude Code for frontend tasks.** You describe what a visitor should be able to do. The agent writes the code and runs checks. You try the result, request fixes and decide what’s ready for review.
 
-New to web development? Follow the roadmap in order. If you already have a task, jump to the relevant guide or use the review checklist before opening a pull request. The exercises and font pairings are suggestions for practice.
+## Start with a coding agent
+
+Open the project folder in your agent. If you don’t have a local copy, open a workspace for your projects and send this first.
+
+> Clone https://github.com/parthdubz/GSX-Summit-Frontend.git into a new folder if it isn’t already here. If a checkout exists, verify its remote and reuse it. Show me the folder, current branch and any local changes. Leave existing work untouched.
+
+Then open the checkout and paste this prompt. Replace the bracketed text with one assigned task, or use the [practice card](#practice-card) if you’re learning.
+
+```text
+Read the README and project instructions. Inspect the files and available scripts.
+My task is [describe one change and who it helps].
+Summarise what exists, what you would change and how you would test it.
+Flag missing designs, content or dependencies. Don’t invent event details.
+Wait for me to review the plan before editing.
+```
+
+Share approved designs and public copy with the agent. Keep credentials, private participant records and secret environment files out of prompts and screenshots.
 
 ## Contents
 
-1. [Learning roadmap](#learning-roadmap)
+1. [Start with a coding agent](#start-with-a-coding-agent) · [Learning roadmap](#learning-roadmap)
 2. [UI and UX design](#ui-and-ux-design)
 3. [Frontend development](#frontend-development)
 4. [Git and GitHub](#git-and-github)
@@ -21,13 +37,13 @@ New to web development? Follow the roadmap in order. If you already have a task,
 
 ## Learning roadmap
 
-| Step | Try this | Move on when… |
+| Step | Ask the agent to… | Your part |
 | --- | --- | --- |
-| 1 · Sketch | Draw the event card on paper. | A classmate can point to the next action without hints. |
-| 2 · Set up | [Clone the project and create a branch](#git-and-github). | Git shows your branch name. |
-| 3 · Build | Write the content in HTML, then style it with CSS. | The card works on a narrow screen. |
-| 4 · Test | Navigate with the keyboard and enlarge the text. | You can still reach and read every control. |
-| 5 · Share | Open a pull request with a screenshot. | A teammate can repeat your checks. |
+| 1 · Explore | Explain the relevant files and what already works. | Confirm the task and intended audience. |
+| 2 · Design | Compare two layouts on a phone. | Choose the one that makes the main action clear. |
+| 3 · Build | Implement the agreed scope on a feature branch. | Review the preview and changed files. |
+| 4 · Test | Run available checks and explain failures. | Try the keyboard, zoom and both themes yourself. |
+| 5 · Share | Draft a pull request with evidence. | Approve the changes and request teammate review. |
 
 ## UI and UX design
 
@@ -37,7 +53,7 @@ New to web development? Follow the roadmap in order. If you already have a task,
 
 Start here before choosing colours. **User experience (UX)** covers the steps someone takes to reach a goal. **User interface (UI)** covers the controls, text and layout they use along the way.
 
-Try two sketches. Put the session title first in one and the date first in the other. Ask a friend, “Can you attend this session after class?” Watch where they look first. Use their answer to decide what needs more emphasis.
+Ask the agent for two wireframes (simple layout sketches), one with the session title first and one with the date first. Ask a friend, “Can you attend this session after class?” Watch where they look first. Use their answer to decide what needs more emphasis.
 
 ## Frontend development
 
@@ -49,43 +65,38 @@ Try two sketches. Put the session title first in one and the date first in the o
 | 2 · Participants | Google sign-in, profiles, solo and duo registration, invitations, review, submission, dashboard and learning resources. |
 | 3 · Competition | Round briefs, submissions, evaluation, qualification, leaderboards, results, Grand Finale and admin controls. |
 
-### First browser exercise
+### Practice card
 
-You can try this now without installing a framework.
+This exercise works even while the repository contains only documentation and assets. Give the agent this prompt in a separate practice workspace.
 
-- **HTML** gives content meaning. Use a heading for the session and a link for navigation.
-- **CSS** controls layout and appearance. Let long titles wrap and keep the date near the title.
-- **JavaScript** adds behaviour. Try it later for a session filter once the full list works on its own.
-
-<details>
-<summary>Build a practice card in a local index.html file</summary>
-
-Save the following as `index.html` in a practice folder and open it in a browser. The link jumps to sample instructions on the same page.
-
-```html
-<!doctype html>
-<html lang="en">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Practice session</title>
-<style>
-  body { font: 1.125rem/1.5 system-ui, sans-serif; margin: 1rem; }
-  article { max-width: 32rem; padding: 1rem; border: 1px solid; }
-  a:focus-visible { outline: 3px solid; outline-offset: 4px; }
-</style>
-<article>
-  <h1>Design your first event card</h1>
-  <p>Saturday · 2 pm · Design lab</p>
-  <a href="#signup">How to register</a>
-</article>
-<h2 id="signup" tabindex="-1">Registration</h2>
-<p>Practice only. No bookings are being taken.</p>
-</html>
+```text
+Create a standalone index.html for a fictional workshop in this practice folder.
+Label it “Practice only”. Include a long title, a sample time and a link
+to registration instructions on the same page. Do not collect information.
+Use semantic HTML, responsive CSS, light and dark colours from the chapter
+table I attached, and a visible keyboard focus outline.
+Preview at 360px and 1280px if possible. Tell me how to open the file,
+what you actually tested and how HTML and CSS each contribute.
+Keep this demo out of the Summit repository.
 ```
 
-Replace the title with a longer one. Shrink the window, then press Tab and Enter to test the link. If the date disappears, check for a fixed height or hidden overflow.
+Attach the [chapter palette](#gsx-student-chapter-palette) to the prompt. Open the preview and press Tab, then Enter. Can you find the link and reach the instructions? If the title gets cut off, send a specific follow-up.
 
-</details>
+> At 360px the title covers the time. Reproduce the overlap, fix the layout without shortening the title, then check both widths again. Show me what changed.
+
+### Implement an assigned feature
+
+Once the application exists and you’ve reviewed the plan, continue in the project checkout.
+
+```text
+Create a feature branch for the agreed task. Reuse existing components,
+theme roles and project conventions. Keep event copy configurable.
+If the app is missing, stop and report what needs scaffolding.
+Limit edits to this task. Test mobile and desktop in both themes.
+Run the available lint, type, build and relevant browser checks.
+Show the changed files, preview instructions, test results and gaps.
+Leave the changes uncommitted for my review.
+```
 
 ![A tiny CSS change sends the Register button sliding across the page.](assets/tiny-css-change.gif)
 
@@ -108,7 +119,7 @@ Prefer CSS and Tailwind transitions for simple animations. GSAP should only be i
 <details>
 <summary>Set up the app and explore the proposed folders</summary>
 
-**This checkout contains documentation and assets.** The npm commands below need a package.json with the planned scripts. Until the app is added, use the browser exercise above.
+**This checkout contains documentation and assets.** The npm commands below need a package.json with the planned scripts. Until the app is added, use the practice card above.
 
 #### Prerequisites
 
@@ -119,37 +130,11 @@ Start with these tools.
 - Git.
 - A code editor such as Visual Studio Code.
 
-#### Installation
+#### Agent setup prompt
 
-Clone the repository:
+> Inspect the lockfile, package manager and package.json scripts. Check that the required tools are installed. If this is an npm project, use npm ci with a matching lockfile or npm install if there is no lockfile. Start the development server with npm run dev if defined. Share the actual preview URL and explain any errors. Avoid unrelated dependency updates.
 
-```bash
-git clone https://github.com/parthdubz/GSX-Summit-Frontend.git
-```
-
-Navigate into the project:
-
-```bash
-cd GSX-Summit-Frontend
-```
-
-Install dependencies:
-
-```bash
-npm install
-```
-
-Start the development server:
-
-```bash
-npm run dev
-```
-
-Open the application at:
-
-```text
-http://localhost:3000
-```
+The commands below are a reference for reading the agent’s output.
 
 #### Available Scripts
 
@@ -348,28 +333,19 @@ Videos should use streaming or embedded playback without providing direct downlo
 Use this before sharing your first change. **Git** records snapshots called commits. A **branch** gives you a place to work independently. On **GitHub**, a pull request lets teammates review your branch before merging it.
 
 <details>
-<summary>From a fresh clone to a pull request</summary>
+<summary>Review the changes and prepare a pull request with your agent</summary>
 
-With Git installed, open a terminal in the folder where you keep projects. If you lack write access, fork the repository on GitHub first and use your fork’s clone URL below.
+Ask for a review before publishing anything.
 
-```sh
-git clone https://github.com/parthdubz/GSX-Summit-Frontend.git
-cd GSX-Summit-Frontend
-git switch -c docs/card-review
-git status
-```
+> Show the diff (the lines that changed), including any new files. Explain each change in plain language. Compare the result with my original task. List checks that passed, failed or were skipped. Draft a pull request with steps a teammate can repeat. Don’t publish yet.
 
-For a documentation contribution, make a small improvement to this README. Check the diff (the lines you changed), then stage only the file you want to include.
+Check the preview yourself and read the [review checklist](#review-checklist). If you find a problem, describe what you expected, what happened and how to reproduce it. Ask the agent to fix it and rerun the affected checks.
 
-```sh
-git diff -- README.md
-git add README.md
-git diff --staged
-git commit -m "Clarify the event card review steps"
-git push -u origin docs/card-review
-```
+When you’re satisfied, send this prompt for your assigned feature.
 
-On GitHub, open **Compare & pull request** against the chapter repository’s default branch. Explain what changed and how you checked it. For visual changes, include narrow and wide screenshots.
+> Confirm the current feature branch and remote. Stage only the files I reviewed, commit them and push the feature branch. Open a draft pull request against the chapter repository’s default branch and share its URL. If you lack access, explain which step remains. Do not merge.
+
+If you contribute through a fork, have the agent push to your fork and target the chapter repository for review.
 
 </details>
 
@@ -536,6 +512,6 @@ Progress should be reported every two days, with weekly team-lead meetings.
 
 ## Your first contribution
 
-A confusing instruction is a good first issue. Share the step you tried, what you expected and what happened. The next student who follows the guide will benefit from your notes.
+Start with the [practice card](#practice-card). Once you can explain why it works, give your agent one assigned task and use the same review process.
 
 [Back to the roadmap](#learning-roadmap)
