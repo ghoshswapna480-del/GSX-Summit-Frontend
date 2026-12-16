@@ -2,13 +2,19 @@
 
 # GSX Student Chapter · Frontend resource hub
 
+## MOST IMPORTANT — Watch the Git and GitHub tutorial first
+
+[![Watch CodeWithHarry’s beginner Git and GitHub tutorial in Hindi](https://i.ytimg.com/vi/AB3J8ufDYHQ/mqdefault.jpg)](https://youtu.be/AB3J8ufDYHQ?si=XRKbbv-wQbFlIhYD)
+
+[Complete Git and GitHub Tutorial for Beginners in Hindi · CodeWithHarry](https://youtu.be/AB3J8ufDYHQ?si=XRKbbv-wQbFlIhYD)
+
 Welcome to **GSX Innovation Summit 2027**, backed by GirlScript Foundation.
 
 **Use a coding agent such as Codex or Claude Code for frontend tasks.** You describe what a visitor should be able to do. The agent writes the code and runs checks. You try the result, request fixes and decide what’s ready for review.
 
 ## Start with a coding agent
 
-Need a no-fee local option? Follow the [Claude Code and DeepSeek setup](#claude-code-and-a-local-deepseek-api), then return here.
+New to Claude Code? Start with the [video and setup choices](#claude-code-and-a-local-deepseek-api), then return here.
 
 Open the project folder in your agent. If you don’t have a local copy, open a workspace for your projects and send this first.
 
@@ -28,7 +34,7 @@ Share approved designs and public copy with the agent. Keep credentials, private
 
 ## Contents
 
-1. [Start with a coding agent](#start-with-a-coding-agent) · [Local setup](#claude-code-and-a-local-deepseek-api) · [Learning roadmap](#learning-roadmap)
+1. [Start with a coding agent](#start-with-a-coding-agent) · [FreeLLMAPI + Groq](#video-setup-with-freellmapi-and-groq) · [Local setup](#run-deepseek-locally) · [Learning roadmap](#learning-roadmap)
 2. [UI and UX design](#ui-and-ux-design)
 3. [Frontend development](#frontend-development)
 4. [Git and GitHub](#git-and-github)
@@ -42,6 +48,44 @@ Share approved designs and public copy with the agent. Keep credentials, private
 [![Watch ReachMora’s Claude Code for FREE tutorial on YouTube](https://i.ytimg.com/vi/UdKBjAnfPfE/mqdefault.jpg)](https://youtu.be/UdKBjAnfPfE?si=aYOJVR9GESBhnoBt)
 
 [Claude Code for FREE · ReachMora](https://youtu.be/UdKBjAnfPfE?si=aYOJVR9GESBhnoBt)
+
+### Video setup with FreeLLMAPI and Groq
+
+The video uses **Groq** (ends in **q**) and Google AI Studio. **Grok** (ends in **k**) is an xAI product. For the video walkthrough, start with Groq. If you want to run entirely on your computer, skip to [local DeepSeek](#run-deepseek-locally).
+
+#### 1. Get a Groq key
+
+1. Sign in to [Groq Console](https://console.groq.com/keys) and select your project.
+2. Choose **Create API Key**, name it `gsx-practice` and copy it into a password manager. Check your [free plan limits](https://console.groq.com/docs/rate-limits) before starting.
+3. Optionally, create a Gemini key in [Google AI Studio](https://aistudio.google.com/apikey). Check the selected project's billing and quotas first. One working provider is enough to begin.
+
+#### 2. Connect the key to FreeLLMAPI
+
+1. Install the [FreeLLMAPI desktop app](https://github.com/tashfeenahmed/freellmapi#desktop-app) and open its dashboard from the tray. Keep the app running.
+2. Open **Keys**, select **Groq**, add your Groq key and save. If you created a Gemini key, add it separately under Google. Only enable providers you trust with your prompts and project files.
+3. In the dashboard playground, choose an available Groq model and ask it to reply with “Ready”. Check which provider answered. If you reach a quota, wait for it to reset.
+4. Copy the **unified API key** from the Keys page. This is the key Claude Desktop will use. Keep both keys out of chat messages, screenshots, source files and Git.
+
+#### 3. Enable Developer Mode in Claude Desktop
+
+1. Open [Claude Desktop](https://claude.com/download). Choose **Help → Troubleshooting → Enable Developer Mode**, then **Developer → Configure Third-Party Inference**.
+2. In Setup, select **Gateway**. From the FreeLLMAPI tray, choose **Copy Claude URL** and paste it into **Gateway base URL**. The desktop default is `http://127.0.0.1:31415`. A separate server installation defaults to `http://localhost:3001`. Leave off `/v1`.
+3. Choose API key authentication (`x-api-key`) and paste the **FreeLLMAPI unified key**. Click **Check again**, confirm model discovery succeeds and finish setup.
+4. In the Code tab, open the checkout and ask “Which phase comes first in README.md? Read only.” Check the FreeLLMAPI dashboard to see which model handled the request. Claude model names here can be aliases for other providers.
+
+If the gateway is unreachable, reopen FreeLLMAPI and copy its Claude URL again. For authentication errors, check that the provider key is in FreeLLMAPI and the unified key is in Claude. See the [gateway guide](https://github.com/tashfeenahmed/freellmapi/blob/main/docs/en/clients/01-agent-clients.md#claude-desktop-third-party-gateway).
+
+<details>
+<summary>Using Grok instead? Create an xAI key</summary>
+
+1. Sign in to the [xAI Console](https://console.x.ai/) and choose your team.
+2. Review billing and available credits. Groq’s free allowance does not apply to xAI.
+3. Open **API Keys**, choose **Create API key**, name the key and store it privately.
+4. Follow the [xAI quickstart](https://docs.x.ai/developers/quickstart) to test it. Only enter it in a client configured for xAI. The Groq field above cannot accept it.
+
+</details>
+
+### Local alternative with Ollama
 
 **Want to practise without paying per request?** Run a model on your computer with Ollama. Claude Code provides the coding interface, and the local model generates the answers. This setup uses your computer’s memory and processing power. It doesn’t include free access to Anthropic’s hosted Claude models. [DeepSeek’s hosted API](https://api-docs.deepseek.com/quick_start/pricing/) also bills by usage.
 
@@ -374,11 +418,7 @@ Videos should use streaming or embedded playback without providing direct downlo
 
 ## Git and GitHub
 
-[![Watch CodeWithHarry’s beginner Git and GitHub tutorial in Hindi](https://i.ytimg.com/vi/AB3J8ufDYHQ/mqdefault.jpg)](https://youtu.be/AB3J8ufDYHQ?si=XRKbbv-wQbFlIhYD)
-
-[Complete Git and GitHub Tutorial for Beginners in Hindi · CodeWithHarry](https://youtu.be/AB3J8ufDYHQ?si=XRKbbv-wQbFlIhYD)
-
-Use this before sharing your first change. **Git** records snapshots called commits. A **branch** gives you a place to work independently. On **GitHub**, a pull request lets teammates review your branch before merging it.
+**Git** records snapshots called commits. A **branch** gives you a place to work independently. On **GitHub**, a pull request lets teammates review your branch before merging it.
 
 <details>
 <summary>Review the changes and prepare a pull request with your agent</summary>
