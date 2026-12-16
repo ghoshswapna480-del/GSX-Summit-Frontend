@@ -8,6 +8,8 @@ Welcome to **GSX Innovation Summit 2027**, backed by GirlScript Foundation.
 
 ## Start with a coding agent
 
+Need a no-fee local option? Follow the [Claude Code and DeepSeek setup](#claude-code-and-a-local-deepseek-api), then return here.
+
 Open the project folder in your agent. If you don’t have a local copy, open a workspace for your projects and send this first.
 
 > Clone https://github.com/parthdubz/GSX-Summit-Frontend.git into a new folder if it isn’t already here. If a checkout exists, verify its remote and reuse it. Show me the folder, current branch and any local changes. Leave existing work untouched.
@@ -26,7 +28,7 @@ Share approved designs and public copy with the agent. Keep credentials, private
 
 ## Contents
 
-1. [Start with a coding agent](#start-with-a-coding-agent) · [Learning roadmap](#learning-roadmap)
+1. [Start with a coding agent](#start-with-a-coding-agent) · [Local setup](#claude-code-and-a-local-deepseek-api) · [Learning roadmap](#learning-roadmap)
 2. [UI and UX design](#ui-and-ux-design)
 3. [Frontend development](#frontend-development)
 4. [Git and GitHub](#git-and-github)
@@ -34,6 +36,52 @@ Share approved designs and public copy with the agent. Keep credentials, private
 6. [GSX official palette](#gsx-official-palette)
 7. [GSX Student Chapter palette](#gsx-student-chapter-palette)
 8. [Review checklist](#review-checklist)
+
+## Claude Code and a local DeepSeek API
+
+[![Watch ReachMora’s Claude Code for FREE tutorial on YouTube](https://i.ytimg.com/vi/UdKBjAnfPfE/mqdefault.jpg)](https://youtu.be/UdKBjAnfPfE?si=aYOJVR9GESBhnoBt)
+
+[Claude Code for FREE · ReachMora](https://youtu.be/UdKBjAnfPfE?si=aYOJVR9GESBhnoBt)
+
+**Want to practise without paying per request?** Run a model on your computer with Ollama. Claude Code provides the coding interface, and the local model generates the answers. This setup uses your computer’s memory and processing power. It doesn’t include free access to Anthropic’s hosted Claude models. [DeepSeek’s hosted API](https://api-docs.deepseek.com/quick_start/pricing/) also bills by usage.
+
+### Run DeepSeek locally
+
+1. [Install Ollama](https://ollama.com/download) and open it. On Windows, open PowerShell after installation.
+2. Download [DeepSeek R1 7B](https://ollama.com/library/deepseek-r1:7b) with the command below. Allow several GB for the download.
+
+```sh
+ollama pull deepseek-r1:7b
+```
+
+3. Test the [local API](https://docs.ollama.com/api/generate) in PowerShell. No API key is required.
+
+```powershell
+$body = @{
+    model = 'deepseek-r1:7b'
+    prompt = 'Explain keyboard focus in one sentence.'
+    stream = $false
+} | ConvertTo-Json
+
+$result = Invoke-RestMethod -Method Post -Uri 'http://localhost:11434/api/generate' -ContentType 'application/json' -Body $body
+$result.response
+```
+
+A text answer confirms the local API works. If the connection fails, start Ollama and retry. If the model is missing, check `ollama list` and compare the name with the one in the request. Keep this endpoint on your own machine.
+
+### Connect Claude Code
+
+Install [Claude Code](https://code.claude.com/docs/en/setup), open a terminal in the project folder and run the [Ollama launcher](https://docs.ollama.com/integrations/claude-code).
+
+```sh
+ollama launch claude --model deepseek-r1:7b
+```
+
+Confirm the selected model is local. Try this read-only task first.
+
+> Read README.md and tell me which Summit phase comes first. Quote the heading where you found it. Leave all files unchanged.
+
+Check that the agent actually reads the file. A successful chat response alone doesn’t confirm tool support. If file access fails, run `ollama launch claude` and select a local model with tool support. Ollama recommends a context window of at least 64K tokens for coding, which can require substantial memory. If your machine struggles, use the local API for short questions and a working agent for repository edits.
 
 ## Learning roadmap
 
