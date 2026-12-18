@@ -1,29 +1,52 @@
-// Server Component — static event content needs no browser state or event handlers.
-import { eventConfig } from "@/config/event";
-
+// Server Component — renders static summit content and a decorative graphic without browser state.
 export function Hero() {
   return (
-    <section id="top" aria-labelledby="hero-title" className="overflow-hidden bg-[var(--gsx-background)]">
-      <div className="mx-auto grid max-w-7xl items-center gap-[var(--space-12)] px-[var(--space-6)] py-[var(--space-16)] md:grid-cols-2 md:py-[var(--space-20)]">
-        <div className="max-w-2xl">
-          {(eventConfig.dateLabel || eventConfig.locationLabel) && <p className="mb-[var(--space-4)] text-sm font-semibold uppercase tracking-[0.18em] text-[var(--gsx-primary-text)]">{[eventConfig.dateLabel, eventConfig.locationLabel].filter(Boolean).join(" · ")}</p>}
-          <h1 id="hero-title" className="text-5xl font-bold leading-[1.05] tracking-tight text-[var(--gsx-foreground)] sm:text-6xl lg:text-7xl">{eventConfig.name}</h1>
-          <p className="mt-[var(--space-6)] max-w-xl text-lg leading-relaxed text-[var(--gsx-muted-foreground)]">{eventConfig.tagline}</p>
-          <div className="mt-[var(--space-8)] flex flex-col gap-[var(--space-3)] sm:flex-row">
-            {eventConfig.registrationHref ? <a id="register" href={eventConfig.registrationHref} className="inline-flex min-h-12 items-center justify-center rounded-[var(--radius-md)] bg-[var(--gsx-primary)] px-[var(--space-6)] py-[var(--space-3)] font-semibold text-[var(--gsx-primary-foreground)] transition-colors duration-[var(--duration-fast)] ease-[var(--ease-standard)] hover:bg-[var(--gsx-primary-hover)] active:bg-[var(--gsx-primary-active)]">Register</a> : <button id="register" type="button" disabled aria-describedby="event-status" className="inline-flex min-h-12 cursor-not-allowed items-center justify-center rounded-[var(--radius-md)] bg-[var(--gsx-primary)] px-[var(--space-6)] py-[var(--space-3)] font-semibold text-[var(--gsx-primary-foreground)] opacity-70">Register</button>}
-            {eventConfig.calendarHref ? <a href={eventConfig.calendarHref} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 items-center justify-center rounded-[var(--radius-md)] border border-[var(--gsx-border-strong)] bg-[var(--gsx-secondary)] px-[var(--space-6)] py-[var(--space-3)] font-semibold text-[var(--gsx-secondary-foreground)] transition-colors duration-[var(--duration-fast)] ease-[var(--ease-standard)] hover:bg-[var(--gsx-secondary-hover)]">Add to calendar<span className="sr-only"> (opens in a new tab)</span></a> : <button type="button" disabled aria-describedby="event-status" className="inline-flex min-h-12 cursor-not-allowed items-center justify-center rounded-[var(--radius-md)] border border-[var(--gsx-border-strong)] bg-[var(--gsx-secondary)] px-[var(--space-6)] py-[var(--space-3)] font-semibold text-[var(--gsx-secondary-foreground)] opacity-70">Add to calendar</button>}
+    <section id="top" aria-labelledby="hero-title" className="relative isolate overflow-hidden bg-[var(--gsx-background)]">
+      <div aria-hidden="true" className="pointer-events-none absolute inset-y-0 right-0 hidden w-[44%] border-l border-[var(--gsx-rule-quiet)] lg:block" />
+      <div className="relative mx-auto grid max-w-7xl items-center gap-[var(--space-12)] px-[var(--space-6)] py-[var(--space-16)] sm:py-[var(--space-20)] lg:min-h-[44rem] lg:grid-cols-[1.05fr_0.95fr] lg:gap-[var(--space-8)] lg:py-[var(--space-24)]">
+        <div className="relative z-10 max-w-3xl">
+          <p className="mb-[var(--space-6)] inline-flex items-center gap-[var(--space-3)] text-sm font-semibold text-[var(--gsx-primary-text)]">
+            <span aria-hidden="true" className="h-[2px] w-8 bg-[var(--gsx-primary)]" />
+            GSX Innovation Summit 2027
+          </p>
+          <h1 id="hero-title" className="max-w-3xl text-[clamp(3.4rem,9vw,7.5rem)] font-semibold leading-[0.91] tracking-[-0.075em] text-[var(--gsx-foreground)]">
+            Ideas in<br />motion<span className="text-[var(--gsx-primary)]">.</span>
+          </h1>
+          <p className="mt-[var(--space-8)] max-w-lg text-lg leading-relaxed text-[var(--gsx-muted-foreground)] sm:text-xl">
+            Meet the people shaping what comes next.
+          </p>
+          <div className="mt-[var(--space-10)] flex flex-col gap-[var(--space-4)] sm:flex-row sm:items-center">
+            <a href="#about" className="inline-flex min-h-12 items-center justify-center gap-[var(--space-4)] rounded-[var(--radius-md)] bg-[var(--gsx-primary)] px-[var(--space-6)] font-semibold text-[var(--gsx-primary-foreground)] shadow-[var(--gsx-shadow-raised)] transition-colors duration-[var(--duration-fast)] ease-[var(--ease-standard)] hover:bg-[var(--gsx-primary-hover)] active:bg-[var(--gsx-primary-active)] focus-visible:outline-offset-4">
+              Explore the summit
+              <svg aria-hidden="true" viewBox="0 0 20 20" fill="none" className="size-5"><path d="M3.5 10h12m-5-5 5 5-5 5" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" /></svg>
+            </a>
+            <a href="#program" className="inline-flex min-h-12 items-center justify-center rounded-[var(--radius-md)] px-[var(--space-5)] font-semibold text-[var(--gsx-foreground)] underline decoration-[var(--gsx-border-strong)] underline-offset-4 transition-colors duration-[var(--duration-fast)] ease-[var(--ease-standard)] hover:text-[var(--gsx-primary-text)] focus-visible:outline-offset-4">
+              See what’s ahead
+            </a>
           </div>
-          <p id="event-status" className="mt-[var(--space-4)] text-sm text-[var(--gsx-muted-foreground)]">Event dates, location, registration, and calendar details are pending confirmation.</p>
+          <p className="mt-[var(--space-12)] text-sm text-[var(--gsx-muted-foreground)]">A gathering for ideas, people, and possibility.</p>
         </div>
-        <div aria-hidden="true" className="relative mx-auto aspect-[4/3] w-full max-w-xl overflow-hidden rounded-[var(--radius-lg)] border border-[var(--gsx-border)] bg-[var(--gsx-card)] p-[var(--space-6)] shadow-[var(--gsx-shadow-raised)]">
-          <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_75%_20%,var(--gsx-secondary-hover),transparent_55%),linear-gradient(145deg,var(--gsx-muted),var(--gsx-card))]" />
-          <div className="absolute left-[16%] top-[16%] size-40 rounded-full border border-[var(--gsx-rule)] bg-[var(--gsx-primary)]/15 sm:size-56" />
-          <div className="absolute right-[12%] top-[12%] size-32 rounded-full bg-[var(--gsx-primary)]/20 sm:size-44" />
-          <div className="absolute bottom-[16%] left-[25%] h-[42%] w-[55%] -skew-x-12 rounded-[var(--radius-md)] border border-[var(--gsx-border)] bg-[var(--gsx-card)]/80 shadow-[var(--gsx-shadow-overlay)]" />
-          <div className="absolute bottom-[12%] right-[12%] size-4 rounded-full bg-[var(--gsx-primary)] shadow-[0_0_3rem_var(--gsx-primary)]" />
-          <span className="absolute bottom-[var(--space-6)] left-[var(--space-6)] rounded-full border border-[var(--gsx-border)] bg-[var(--gsx-card)] px-[var(--space-4)] py-[var(--space-2)] text-xs font-semibold uppercase tracking-widest text-[var(--gsx-muted-foreground)]">Future, together</span>
+
+        <div aria-hidden="true" className="relative mx-auto aspect-square w-full max-w-[34rem]">
+          <div className="absolute inset-[8%] rounded-full border border-[var(--gsx-rule-quiet)]" />
+          <div className="absolute inset-[18%] rounded-full border border-[var(--gsx-rule-quiet)]" />
+          <div className="absolute inset-[28%] rounded-full border border-[var(--gsx-rule-quiet)]" />
+          <div className="absolute left-1/2 top-0 h-full w-px -translate-x-1/2 bg-[var(--gsx-rule-quiet)]" />
+          <div className="absolute left-0 top-1/2 h-px w-full -translate-y-1/2 bg-[var(--gsx-rule-quiet)]" />
+          <div className="absolute inset-[14%] rotate-45 rounded-[var(--radius-xl)] border border-[var(--gsx-border)]" />
+          <div className="absolute left-[21%] top-[13%] size-[14%] rounded-full bg-[var(--gsx-primary)] shadow-[var(--gsx-shadow-overlay)]" />
+          <div className="absolute bottom-[17%] right-[13%] size-[9%] rounded-full border-[8px] border-[var(--gsx-secondary)] bg-[var(--gsx-background)]" />
+          <div className="absolute inset-[29%] grid place-items-center rounded-full bg-[var(--gsx-card)] shadow-[var(--gsx-shadow-raised)]">
+            <div className="text-center">
+              <span className="block text-[clamp(4rem,10vw,7rem)] font-semibold leading-none tracking-[-0.09em] text-[var(--gsx-foreground)]">27</span>
+              <span className="mt-[var(--space-2)] block text-xs font-semibold tracking-[0.18em] text-[var(--gsx-primary-text)]">GSX</span>
+            </div>
+          </div>
+          <div className="absolute bottom-[10%] left-[7%] max-w-[9rem] text-sm leading-snug text-[var(--gsx-muted-foreground)]">One gathering.<br />Many directions.</div>
+          <div className="absolute right-[2%] top-[13%] max-w-[7rem] text-right text-sm font-semibold leading-snug text-[var(--gsx-foreground)]">Ideas find<br />their people.</div>
         </div>
       </div>
+      <div aria-hidden="true" className="absolute bottom-0 left-0 h-[var(--space-1)] w-1/3 bg-[var(--gsx-primary)]" />
     </section>
   );
 }
