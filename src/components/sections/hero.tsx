@@ -3,16 +3,16 @@ export function Hero() {
   return (
     <section id="top" aria-labelledby="hero-title" className="relative isolate overflow-hidden bg-[var(--gsx-background)]">
       <div aria-hidden="true" className="pointer-events-none absolute inset-y-0 right-0 hidden w-[44%] border-l border-[var(--gsx-rule-quiet)] lg:block" />
-      <div className="relative mx-auto grid max-w-7xl items-center gap-[var(--space-12)] px-[var(--space-6)] py-[var(--space-16)] sm:py-[var(--space-20)] lg:min-h-[44rem] lg:grid-cols-[1.05fr_0.95fr] lg:gap-[var(--space-8)] lg:py-[var(--space-24)]">
+      <div className="relative mx-auto grid max-w-7xl items-center gap-[var(--space-12)] px-[var(--space-6)] py-[var(--space-16)] sm:py-[var(--space-20)] lg:grid-cols-[1.05fr_0.95fr] lg:gap-[var(--space-8)] lg:py-[var(--space-24)]">
         <div className="relative z-10 max-w-3xl">
           <p className="mb-[var(--space-6)] inline-flex items-center gap-[var(--space-3)] text-sm font-semibold text-[var(--gsx-primary-text)]">
             <span aria-hidden="true" className="h-[2px] w-8 bg-[var(--gsx-primary)]" />
             GSX Innovation Summit 2027
           </p>
-          <h1 id="hero-title" className="max-w-3xl text-[clamp(3.4rem,9vw,7.5rem)] font-semibold leading-[0.91] tracking-[-0.075em] text-[var(--gsx-foreground)]">
+          <h1 id="hero-title" className="max-w-3xl text-[var(--font-size-3xl)] font-semibold leading-[0.91] tracking-[-0.075em] text-[var(--gsx-foreground)] sm:text-[var(--font-size-4xl)] lg:text-[var(--font-size-5xl)]">
             Ideas in<br />motion<span className="text-[var(--gsx-primary)]">.</span>
           </h1>
-          <p className="mt-[var(--space-8)] max-w-lg text-lg leading-relaxed text-[var(--gsx-muted-foreground)] sm:text-xl">
+          <p className="mt-[var(--space-8)] max-w-lg text-[var(--font-size-lg)] leading-relaxed text-[var(--gsx-muted-foreground)] sm:text-[var(--font-size-xl)]">
             Meet the people shaping what comes next.
           </p>
           <div className="mt-[var(--space-10)] flex flex-col gap-[var(--space-4)] sm:flex-row sm:items-center">
@@ -35,10 +35,10 @@ export function Hero() {
           <div className="absolute left-0 top-1/2 h-px w-full -translate-y-1/2 bg-[var(--gsx-rule-quiet)]" />
           <div className="absolute inset-[14%] rotate-45 rounded-[var(--radius-xl)] border border-[var(--gsx-border)]" />
           <div className="absolute left-[21%] top-[13%] size-[14%] rounded-full bg-[var(--gsx-primary)] shadow-[var(--gsx-shadow-overlay)]" />
-          <div className="absolute bottom-[17%] right-[13%] size-[9%] rounded-full border-[8px] border-[var(--gsx-secondary)] bg-[var(--gsx-background)]" />
+          <div className="absolute bottom-[17%] right-[13%] size-[9%] rounded-full border-[var(--space-2)] border-[var(--gsx-secondary)] bg-[var(--gsx-background)]" />
           <div className="absolute inset-[29%] grid place-items-center rounded-full bg-[var(--gsx-card)] shadow-[var(--gsx-shadow-raised)]">
             <div className="text-center">
-              <span className="block text-[clamp(4rem,10vw,7rem)] font-semibold leading-none tracking-[-0.09em] text-[var(--gsx-foreground)]">27</span>
+              <span className="block text-[var(--font-size-4xl)] font-semibold leading-none tracking-[-0.09em] text-[var(--gsx-foreground)] sm:text-[var(--font-size-5xl)]">27</span>
               <span className="mt-[var(--space-2)] block text-xs font-semibold tracking-[0.18em] text-[var(--gsx-primary-text)]">GSX</span>
             </div>
           </div>

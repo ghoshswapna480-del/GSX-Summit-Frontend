@@ -30,12 +30,12 @@ export default function HomePage() {
           <div className="mx-auto grid max-w-7xl gap-[var(--space-12)] px-[var(--space-6)] py-[var(--space-20)] md:grid-cols-[0.8fr_1.2fr] md:gap-[var(--space-20)] md:py-[var(--space-32)]">
             <div>
               <p className="mb-[var(--space-4)] text-sm font-semibold text-[var(--gsx-primary-text)]">The summit</p>
-              <h2 id="about-title" className="max-w-md text-4xl font-semibold leading-tight tracking-[-0.04em] sm:text-5xl">
+              <h2 id="about-title" className="max-w-md text-[var(--font-size-2xl)] font-semibold leading-tight tracking-[-0.04em] sm:text-[var(--font-size-3xl)]">
                 Innovation moves when we move together.
               </h2>
             </div>
             <div className="max-w-2xl self-end">
-              <p className="text-xl leading-relaxed text-[var(--gsx-muted-foreground)] sm:text-2xl">
+              <p className="text-[var(--font-size-xl)] leading-relaxed text-[var(--gsx-muted-foreground)] sm:text-[var(--font-size-2xl)]">
                 GSX Innovation Summit is a place to share ideas, meet new perspectives, and explore what could come next.
               </p>
               <a href="#program" className="mt-[var(--space-8)] inline-flex min-h-11 items-center gap-[var(--space-3)] rounded-[var(--radius-sm)] font-semibold text-[var(--gsx-foreground)] underline decoration-[var(--gsx-primary)] decoration-2 underline-offset-8 focus-visible:outline-offset-4">
@@ -50,13 +50,13 @@ export default function HomePage() {
           <div className="mx-auto max-w-7xl px-[var(--space-6)] py-[var(--space-20)] md:py-[var(--space-24)]">
             <div className="mb-[var(--space-12)] max-w-xl">
               <p className="mb-[var(--space-4)] text-sm font-semibold text-[var(--gsx-primary-text)]">A shared starting point</p>
-              <h2 className="text-3xl font-semibold leading-tight tracking-[-0.035em] sm:text-4xl">Curiosity is where progress begins.</h2>
+              <h2 className="text-[var(--font-size-2xl)] font-semibold leading-tight tracking-[-0.035em] sm:text-[var(--font-size-3xl)]">Curiosity is where progress begins.</h2>
             </div>
             <div className="grid border-y border-[var(--gsx-rule-quiet)] sm:grid-cols-3">
               {focusAreas.map((item, index) => (
                 <article key={item.title} className={`py-[var(--space-8)] sm:py-[var(--space-10)] ${index > 0 ? "border-t border-[var(--gsx-rule-quiet)] sm:border-l sm:border-t-0 sm:pl-[var(--space-8)]" : "sm:pr-[var(--space-8)]"} ${index === 1 ? "sm:px-[var(--space-8)]" : ""} ${index === 2 ? "sm:pl-[var(--space-8)]" : ""}`}>
                   <span aria-hidden="true" className="mb-[var(--space-8)] block h-[3px] w-10 bg-[var(--gsx-primary)]" />
-                  <h3 className="mb-[var(--space-3)] text-2xl font-semibold tracking-tight">{item.title}</h3>
+                  <h3 className="mb-[var(--space-3)] text-[var(--font-size-xl)] font-semibold tracking-tight">{item.title}</h3>
                   <p className="max-w-sm leading-relaxed text-[var(--gsx-muted-foreground)]">{item.copy}</p>
                 </article>
               ))}
@@ -68,8 +68,8 @@ export default function HomePage() {
           <div className="mx-auto grid max-w-7xl gap-[var(--space-12)] px-[var(--space-6)] py-[var(--space-20)] md:grid-cols-[1fr_1fr] md:gap-[var(--space-20)] md:py-[var(--space-24)]">
             <div>
               <p className="mb-[var(--space-4)] text-sm font-semibold text-[var(--gsx-primary-text)]">The next chapter</p>
-              <h2 id="program-title" className="max-w-lg text-4xl font-semibold leading-tight tracking-[-0.04em] sm:text-5xl">The details are taking shape.</h2>
-              <p className="mt-[var(--space-6)] max-w-lg text-lg leading-relaxed text-[var(--gsx-muted-foreground)]">
+              <h2 id="program-title" className="max-w-lg text-[var(--font-size-2xl)] font-semibold leading-tight tracking-[-0.04em] sm:text-[var(--font-size-3xl)]">The details are taking shape.</h2>
+              <p className="mt-[var(--space-6)] max-w-lg text-[var(--font-size-lg)] leading-relaxed text-[var(--gsx-muted-foreground)]">
                 We’re preparing the summit information now. Check back here for confirmed speakers, the program, and registration details.
               </p>
             </div>
@@ -88,7 +88,7 @@ export default function HomePage() {
           <div className="mx-auto flex max-w-7xl flex-col gap-[var(--space-8)] px-[var(--space-6)] py-[var(--space-16)] sm:flex-row sm:items-end sm:justify-between md:py-[var(--space-20)]">
             <div className="max-w-2xl">
               <p className="mb-[var(--space-3)] text-sm font-semibold">GSX Innovation Summit 2027</p>
-              <h2 id="register-title" className="text-4xl font-semibold leading-tight tracking-[-0.04em] sm:text-5xl">Be part of what’s next.</h2>
+              <h2 id="register-title" className="text-[var(--font-size-2xl)] font-semibold leading-tight tracking-[-0.04em] sm:text-[var(--font-size-3xl)]">Be part of what’s next.</h2>
             </div>
             <p className="max-w-sm text-base leading-relaxed text-[var(--gsx-primary-foreground)]/85">Registration information will be shared when it is confirmed.</p>
           </div>
