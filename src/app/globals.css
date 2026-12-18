@@ -1,0 +1,283 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+
+  /* Color scale — brand & semantic ramps (flame, sand, ink, success, warning, danger, info) */
+  --gsx-flame-50: oklch(0.9749 0.0125 35.73);
+  --gsx-flame-100: oklch(0.9454 0.0281 36.87);
+  --gsx-flame-200: oklch(0.8906 0.0586 35.30);
+  --gsx-flame-300: oklch(0.8199 0.1028 34.83);
+  --gsx-flame-400: oklch(0.7212 0.1601 35.07);
+  --gsx-flame-500: oklch(0.6269 0.1970 34.85);
+  --gsx-flame-600: oklch(0.5793 0.1998 34.82);
+  --gsx-flame-700: oklch(0.4993 0.1766 34.67);
+  --gsx-flame-800: oklch(0.4202 0.1487 34.63);
+  --gsx-flame-900: oklch(0.3392 0.1177 34.96);
+  --gsx-flame-950: oklch(0.2605 0.0900 34.58);
+  --gsx-sand-50: oklch(0.9742 0.0101 58.22);
+  --gsx-sand-100: oklch(0.9441 0.0254 59.91);
+  --gsx-sand-200: oklch(0.9479 0.0772 94.73);
+  --gsx-sand-300: oklch(0.8197 0.0897 61.09);
+  --gsx-sand-400: oklch(0.7205 0.1365 61.67);
+  --gsx-sand-500: oklch(0.6269 0.1450 61.42);
+  --gsx-sand-600: oklch(0.5806 0.1335 62.07);
+  --gsx-sand-700: oklch(0.5000 0.1156 61.47);
+  --gsx-sand-800: oklch(0.4195 0.0974 60.99);
+  --gsx-sand-900: oklch(0.3405 0.0783 62.07);
+  --gsx-sand-950: oklch(0.2615 0.0609 60.71);
+  --gsx-ink-50: oklch(0.9782 0.0134 60.57);
+  --gsx-ink-100: oklch(0.9479 0.0221 63.20);
+  --gsx-ink-200: oklch(0.9005 0.0259 63.72);
+  --gsx-ink-300: oklch(0.8342 0.0211 62.81);
+  --gsx-ink-400: oklch(0.7339 0.0144 60.49);
+  --gsx-ink-500: oklch(0.6204 0.0104 62.49);
+  --gsx-ink-600: oklch(0.5193 0.0138 59.37);
+  --gsx-ink-700: oklch(0.4010 0.0168 60.18);
+  --gsx-ink-800: oklch(0.2986 0.0226 61.07);
+  --gsx-ink-900: oklch(0.2183 0.0288 60.69);
+  --gsx-ink-950: oklch(0.1565 0.0320 62.26);
+  --gsx-success-50: oklch(0.9759 0.0101 145.50);
+  --gsx-success-100: oklch(0.9457 0.0242 151.18);
+  --gsx-success-200: oklch(0.8901 0.0464 150.08);
+  --gsx-success-300: oklch(0.8206 0.0831 149.90);
+  --gsx-success-400: oklch(0.7190 0.1243 150.03);
+  --gsx-success-500: oklch(0.6268 0.1537 150.05);
+  --gsx-success-600: oklch(0.5811 0.1565 149.92);
+  --gsx-success-700: oklch(0.5005 0.1377 150.03);
+  --gsx-success-800: oklch(0.4211 0.1169 149.67);
+  --gsx-success-900: oklch(0.3386 0.0913 150.19);
+  --gsx-success-950: oklch(0.2602 0.0703 150.00);
+  --gsx-warning-50: oklch(0.9748 0.0119 79.79);
+  --gsx-warning-100: oklch(0.9453 0.0288 77.55);
+  --gsx-warning-200: oklch(0.8903 0.0572 78.22);
+  --gsx-warning-300: oklch(0.8195 0.0997 77.56);
+  --gsx-warning-400: oklch(0.7204 0.1500 78.37);
+  --gsx-warning-500: oklch(0.6262 0.1307 77.61);
+  --gsx-warning-600: oklch(0.5808 0.1209 78.30);
+  --gsx-warning-700: oklch(0.5001 0.1045 77.23);
+  --gsx-warning-800: oklch(0.4204 0.0876 78.02);
+  --gsx-warning-900: oklch(0.3394 0.0710 77.07);
+  --gsx-warning-950: oklch(0.2611 0.0547 76.59);
+  --gsx-danger-50: oklch(0.9749 0.0108 17.34);
+  --gsx-danger-100: oklch(0.9454 0.0274 14.88);
+  --gsx-danger-200: oklch(0.8895 0.0568 14.24);
+  --gsx-danger-300: oklch(0.8195 0.1006 14.12);
+  --gsx-danger-400: oklch(0.7197 0.1523 14.15);
+  --gsx-danger-500: oklch(0.6274 0.1876 14.06);
+  --gsx-danger-600: oklch(0.5804 0.1897 14.13);
+  --gsx-danger-700: oklch(0.5007 0.1684 14.17);
+  --gsx-danger-800: oklch(0.4201 0.1415 13.92);
+  --gsx-danger-900: oklch(0.3396 0.1123 13.67);
+  --gsx-danger-950: oklch(0.2591 0.0856 13.77);
+  --gsx-info-50: oklch(0.9741 0.0096 252.81);
+  --gsx-info-100: oklch(0.9455 0.0231 246.04);
+  --gsx-info-200: oklch(0.8894 0.0471 248.36);
+  --gsx-info-300: oklch(0.8191 0.0819 248.31);
+  --gsx-info-400: oklch(0.7212 0.1247 247.76);
+  --gsx-info-500: oklch(0.6268 0.1531 247.90);
+  --gsx-info-600: oklch(0.5794 0.1565 248.13);
+  --gsx-info-700: oklch(0.4993 0.1362 248.53);
+  --gsx-info-800: oklch(0.4208 0.1128 247.83);
+  --gsx-info-900: oklch(0.3407 0.0924 248.30);
+  --gsx-info-950: oklch(0.2590 0.0709 248.69);
+
+  /* Semantic tokens — light theme */
+  --gsx-background: oklch(0.9479 0.0221 63.20);
+  --gsx-foreground: oklch(0.2183 0.0288 60.69);
+  --gsx-card: oklch(0.9782 0.0134 60.57);
+  --gsx-card-foreground: oklch(0.2183 0.0288 60.69);
+  --gsx-popover: oklch(1.0000 0.0000 89.88);
+  --gsx-popover-foreground: oklch(0.2183 0.0288 60.69);
+  --gsx-surface-raised: oklch(1.0000 0.0000 89.88);
+  --gsx-surface-sunken: oklch(0.9005 0.0259 63.72);
+  --gsx-primary: oklch(0.5793 0.1998 34.82);
+  --gsx-primary-foreground: oklch(1.0000 0.0000 89.88);
+  --gsx-primary-hover: oklch(0.4993 0.1766 34.67);
+  --gsx-primary-active: oklch(0.4202 0.1487 34.63);
+  --gsx-primary-subtle: oklch(0.9454 0.0281 36.87);
+  --gsx-primary-text: oklch(0.4993 0.1766 34.67);
+  --gsx-secondary: oklch(0.9005 0.0259 63.72);
+  --gsx-secondary-foreground: oklch(0.2183 0.0288 60.69);
+  --gsx-secondary-hover: oklch(0.8342 0.0211 62.81);
+  --gsx-secondary-active: oklch(0.7339 0.0144 60.49);
+  --gsx-accent: oklch(0.9479 0.0772 94.73);
+  --gsx-accent-foreground: oklch(0.2183 0.0288 60.69);
+  --gsx-accent-hover: oklch(0.8197 0.0897 61.09);
+  --gsx-accent-active: oklch(0.7205 0.1365 61.67);
+  --gsx-muted: oklch(0.9005 0.0259 63.72);
+  --gsx-muted-foreground: oklch(0.2986 0.0226 61.07);
+  --gsx-border: oklch(0.8342 0.0211 62.81);
+  --gsx-border-strong: oklch(0.5193 0.0138 59.37);
+  --gsx-input: oklch(0.5193 0.0138 59.37);
+  --gsx-ring: oklch(0.5793 0.1998 34.82);
+  --gsx-ring-offset: oklch(0.9479 0.0221 63.20);
+  --gsx-destructive: oklch(0.5007 0.1684 14.17);
+  --gsx-destructive-foreground: oklch(1.0000 0.0000 89.88);
+  --gsx-destructive-hover: oklch(0.4201 0.1415 13.92);
+  --gsx-destructive-active: oklch(0.3396 0.1123 13.67);
+  --gsx-success: oklch(0.5005 0.1377 150.03);
+  --gsx-success-foreground: oklch(1.0000 0.0000 89.88);
+  --gsx-success-hover: oklch(0.4211 0.1169 149.67);
+  --gsx-success-active: oklch(0.3386 0.0913 150.19);
+  --gsx-warning: oklch(0.8195 0.0997 77.56);
+  --gsx-warning-foreground: oklch(0.2611 0.0547 76.59);
+  --gsx-warning-hover: oklch(0.7204 0.1500 78.37);
+  --gsx-warning-active: oklch(0.8903 0.0572 78.22);
+  --gsx-info: oklch(0.4993 0.1362 248.53);
+  --gsx-info-foreground: oklch(1.0000 0.0000 89.88);
+  --gsx-info-hover: oklch(0.4208 0.1128 247.83);
+  --gsx-info-active: oklch(0.3407 0.0924 248.30);
+  --gsx-brand-mark: oklch(0.6269 0.1970 34.85);
+  --gsx-destructive-text: oklch(0.5007 0.1684 14.17);
+  --gsx-success-text: oklch(0.5005 0.1377 150.03);
+  --gsx-warning-text: oklch(0.5001 0.1045 77.23);
+  --gsx-info-text: oklch(0.4993 0.1362 248.53);
+  --gsx-surface-hover: oklch(0.9005 0.0259 63.72);
+  --gsx-disabled-surface: oklch(0.9005 0.0259 63.72);
+  --gsx-disabled-foreground: oklch(0.5193 0.0138 59.37);
+  --gsx-rule: oklch(0.2183 0.0288 60.69);
+  --gsx-rule-quiet: oklch(0.8342 0.0211 62.81);
+  --gsx-scrim: oklch(0.15 0.03 61.85 / 0.5);
+  --gsx-wash: oklch(0.627 0.08 34.85 / 0.06);
+  --gsx-shadow-raised: 0 1px 2px oklch(0.2 0.03 61.85 / 0.08), 0 4px 14px oklch(0.2 0.03 61.85 / 0.10);
+  --gsx-shadow-overlay: 0 4px 10px oklch(0.2 0.03 61.85 / 0.10), 0 20px 48px oklch(0.2 0.03 61.85 / 0.16);
+  --gsx-chart-1: oklch(0.6269 0.1970 34.85);
+  --gsx-chart-2: oklch(0.6263 0.1114 216.28);
+  --gsx-chart-3: oklch(0.6274 0.1450 150.17);
+  --gsx-chart-4: oklch(0.6272 0.1593 299.95);
+  --gsx-chart-5: oklch(0.6282 0.1308 78.33);
+
+  /* Radius */
+  --radius-none: 0;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 20px;
+  --radius-full: 999px;
+  --radius: 10px;
+
+  /* Spacing */
+  --space-0: 0;
+  --space-px: 1px;
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+  --space-32: 8rem;
+  --space-40: 10rem;
+
+  /* Motion */
+  --duration-instant: 0ms;
+  --duration-fast: 150ms;
+  --duration-base: 200ms;
+  --duration-slow: 300ms;
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --ease-out: cubic-bezier(0, 0, 0, 1);
+
+  /* --font-sans is intentionally NOT redefined here — next/font (see
+     app/layout.tsx) supplies it with the optimized, self-hosted Inter
+     font + fallback stack under the same custom-property name. */
+  /* Typography */
+  --font-display: Inter, "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-size-overline: 0.6875rem;
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.875rem;
+  --font-size-base: 1rem;
+  --font-size-lg: 1.125rem;
+  --font-size-xl: 1.5rem;
+  --font-size-2xl: 2rem;
+  --font-size-3xl: 3rem;
+  --font-size-4xl: 4.5rem;
+  --font-size-5xl: 7rem;
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-bold: 700;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  /* Semantic tokens — dark theme override (scale ramps above are shared across themes) */
+  --gsx-background: oklch(0.1565 0.0320 62.26);
+  --gsx-foreground: oklch(0.9782 0.0134 60.57);
+  --gsx-card: oklch(0.2183 0.0288 60.69);
+  --gsx-card-foreground: oklch(0.9782 0.0134 60.57);
+  --gsx-popover: oklch(0.2986 0.0226 61.07);
+  --gsx-popover-foreground: oklch(0.9782 0.0134 60.57);
+  --gsx-surface-raised: oklch(0.2986 0.0226 61.07);
+  --gsx-surface-sunken: oklch(0.1350 0.0198 72.71);
+  --gsx-primary: oklch(0.7212 0.1601 35.07);
+  --gsx-primary-foreground: oklch(0.1565 0.0320 62.26);
+  --gsx-primary-hover: oklch(0.8199 0.1028 34.83);
+  --gsx-primary-active: oklch(0.8906 0.0586 35.30);
+  --gsx-primary-subtle: oklch(0.2605 0.0900 34.58);
+  --gsx-primary-text: oklch(0.8199 0.1028 34.83);
+  --gsx-secondary: oklch(0.2183 0.0288 60.69);
+  --gsx-secondary-foreground: oklch(0.9479 0.0221 63.20);
+  --gsx-secondary-hover: oklch(0.2986 0.0226 61.07);
+  --gsx-secondary-active: oklch(0.4010 0.0168 60.18);
+  --gsx-accent: oklch(0.8197 0.0897 61.09);
+  --gsx-accent-foreground: oklch(0.2234 0.0374 86.41);
+  --gsx-accent-hover: oklch(0.9479 0.0772 94.73);
+  --gsx-accent-active: oklch(0.9441 0.0254 59.91);
+  --gsx-muted: oklch(0.2183 0.0288 60.69);
+  --gsx-muted-foreground: oklch(0.8342 0.0211 62.81);
+  --gsx-border: oklch(0.2986 0.0226 61.07);
+  --gsx-border-strong: oklch(0.6204 0.0104 62.49);
+  --gsx-input: oklch(0.6204 0.0104 62.49);
+  --gsx-ring: oklch(0.9441 0.0254 59.91);
+  --gsx-ring-offset: oklch(0.1565 0.0320 62.26);
+  --gsx-destructive: oklch(0.5804 0.1897 14.13);
+  --gsx-destructive-foreground: oklch(1.0000 0.0000 89.88);
+  --gsx-destructive-hover: oklch(0.5007 0.1684 14.17);
+  --gsx-destructive-active: oklch(0.4201 0.1415 13.92);
+  --gsx-success: oklch(0.7190 0.1243 150.03);
+  --gsx-success-foreground: oklch(0.2302 0.0408 170.11);
+  --gsx-success-hover: oklch(0.8206 0.0831 149.90);
+  --gsx-success-active: oklch(0.8901 0.0464 150.08);
+  --gsx-warning: oklch(0.7204 0.1500 78.37);
+  --gsx-warning-foreground: oklch(0.2266 0.0463 91.59);
+  --gsx-warning-hover: oklch(0.8195 0.0997 77.56);
+  --gsx-warning-active: oklch(0.8903 0.0572 78.22);
+  --gsx-info: oklch(0.7212 0.1247 247.76);
+  --gsx-info-foreground: oklch(0.2012 0.0536 256.69);
+  --gsx-info-hover: oklch(0.8191 0.0819 248.31);
+  --gsx-info-active: oklch(0.8894 0.0471 248.36);
+  --gsx-brand-mark: oklch(0.7212 0.1601 35.07);
+  --gsx-destructive-text: oklch(0.7197 0.1523 14.15);
+  --gsx-success-text: oklch(0.7190 0.1243 150.03);
+  --gsx-warning-text: oklch(0.7204 0.1500 78.37);
+  --gsx-info-text: oklch(0.7212 0.1247 247.76);
+  --gsx-surface-hover: oklch(0.2986 0.0226 61.07);
+  --gsx-disabled-surface: oklch(0.2986 0.0226 61.07);
+  --gsx-disabled-foreground: oklch(0.7339 0.0144 60.49);
+  --gsx-rule: oklch(0.9782 0.0134 60.57);
+  --gsx-rule-quiet: oklch(0.4010 0.0168 60.18);
+  --gsx-scrim: oklch(0.04 0.015 61.85 / 0.65);
+  --gsx-wash: oklch(0.72 0.12 34.85 / 0.10);
+  --gsx-shadow-raised: 0 1px 2px oklch(0 0 0 / 0.45), 0 4px 16px oklch(0 0 0 / 0.5);
+  --gsx-shadow-overlay: 0 8px 20px oklch(0 0 0 / 0.5), 0 28px 56px oklch(0 0 0 / 0.6);
+  --gsx-chart-1: oklch(0.6908 0.1967 34.92);
+  --gsx-chart-2: oklch(0.6912 0.1223 215.26);
+  --gsx-chart-3: oklch(0.6904 0.1455 149.90);
+  --gsx-chart-4: oklch(0.6895 0.1608 299.82);
+  --gsx-chart-5: oklch(0.6905 0.1400 78.39);
+}
+
+html { scroll-behavior: smooth; }
+body { min-height: 100vh; background: var(--gsx-background); color: var(--gsx-foreground); font-family: var(--font-sans), sans-serif; }
+:focus-visible { outline: 3px solid var(--gsx-ring); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; }
+}
